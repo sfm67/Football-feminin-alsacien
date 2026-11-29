@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T13:58:09.900365Z",
+ "mis_a_jour": "2026-11-29T23:38:35.098385Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -226,14 +226,14 @@
     {
      "rang": 1,
      "equipe": "FA Illkirch Graffenstaden 3 Féminines",
-     "pts": "24",
-     "j": "8",
-     "g": "8",
+     "pts": "27",
+     "j": "9",
+     "g": "9",
      "n": "0",
      "p": "0",
-     "bp": "48",
+     "bp": "55",
      "bc": "3",
-     "diff": "45",
+     "diff": "52",
      "forme": [
       "V",
       "V",
@@ -245,71 +245,52 @@
     {
      "rang": 2,
      "equipe": "AS Strasbourg 2",
-     "pts": "18",
-     "j": "8",
+     "pts": "19",
+     "j": "9",
      "g": "6",
-     "n": "0",
+     "n": "1",
      "p": "2",
-     "bp": "35",
-     "bc": "14",
+     "bp": "39",
+     "bc": "18",
      "diff": "21",
      "forme": [
+      "N",
       "V",
       "V",
       "V",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
      "rang": 3,
      "equipe": "FC Oberhoffen Féminines",
-     "pts": "11",
-     "j": "8",
-     "g": "4",
+     "pts": "14",
+     "j": "9",
+     "g": "5",
      "n": "0",
      "p": "3",
-     "bp": "22",
-     "bc": "22",
-     "diff": "0",
+     "bp": "27",
+     "bc": "24",
+     "diff": "3",
      "forme": [
-      "D",
       "V",
       "D",
       "V",
-      "D"
+      "D",
+      "V"
      ]
     },
     {
      "rang": 4,
      "equipe": "AS Musau Strasbourg 3 Féminines",
      "pts": "9",
-     "j": "8",
+     "j": "9",
      "g": "3",
      "n": "0",
-     "p": "5",
+     "p": "6",
      "bp": "9",
-     "bc": "26",
-     "diff": "-17",
-     "forme": [
-      "D",
-      "D",
-      "V",
-      "D",
-      "V"
-     ]
-    },
-    {
-     "rang": 5,
-     "equipe": "AS Offwiller Féminines",
-     "pts": "5",
-     "j": "7",
-     "g": "2",
-     "n": "0",
-     "p": "4",
-     "bp": "10",
-     "bc": "24",
-     "diff": "-14",
+     "bc": "33",
+     "diff": "-24",
      "forme": [
       "D",
       "D",
@@ -319,16 +300,35 @@
      ]
     },
     {
+     "rang": 5,
+     "equipe": "AS Offwiller Féminines",
+     "pts": "6",
+     "j": "8",
+     "g": "2",
+     "n": "1",
+     "p": "4",
+     "bp": "14",
+     "bc": "28",
+     "diff": "-14",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
      "rang": 6,
      "equipe": "US Oberschaeffolsheim Féminines",
      "pts": "0",
-     "j": "7",
+     "j": "8",
      "g": "0",
      "n": "0",
-     "p": "7",
-     "bp": "7",
-     "bc": "42",
-     "diff": "-35",
+     "p": "8",
+     "bp": "9",
+     "bc": "47",
+     "diff": "-38",
      "forme": [
       "D",
       "D",
@@ -338,7 +338,7 @@
      ]
     }
    ],
-   "matchs_texte": "9ÈME JOURNÉE\n\nOBERHOFFEN FC\n28 nov.\n18:00\nOBERSCHAEFFOLSHEIM\nAS Strasbourg 2\n28 nov.\n19:30\nOFFWILLER AS\nMUSAU STRASBOURG\n29 nov.\n11:00\nILLKIRCH GRAFF. FA"
+   "matchs_texte": "9ÈME JOURNÉE\n\nOBERHOFFEN FC\n5\n2\nOBERSCHAEFFOLSHEIM\nAS Strasbourg 2\n4\n4\nOFFWILLER AS\nMUSAU STRASBOURG\n0\n7\nILLKIRCH GRAFF. FA"
   },
   {
    "zone": "Départemental",
@@ -535,11 +535,11 @@
      "bc": "17",
      "diff": "-10",
      "forme": [
-      "D",
       "V",
       "D",
       "V",
-      "D"
+      "D",
+      "V"
      ]
     },
     {
@@ -581,7 +581,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nAS Mertzwiller\n5\n2\nMORSBRONN ES\nGUMBRECHTSHOFFEN US\n29 nov.\n09:00\nREIPERTSWILLER US"
+   "matchs_texte": "10ÈME JOURNÉE\n\nAS Mertzwiller\n5\n2\nMORSBRONN ES\nGUMBRECHTSHOFFEN US\n4\n0\nREIPERTSWILLER US"
   },
   {
    "zone": "Départemental",
@@ -610,20 +610,20 @@
     {
      "rang": 2,
      "equipe": "FC Schweighouse sur Moder 1920 Féminines",
-     "pts": "15",
-     "j": "7",
-     "g": "5",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
      "n": "0",
      "p": "2",
-     "bp": "17",
+     "bp": "21",
      "bc": "15",
-     "diff": "2",
+     "diff": "6",
      "forme": [
+      "V",
       "V",
       "D",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -649,13 +649,13 @@
      "rang": 4,
      "equipe": "FC Gries 2 Féminines",
      "pts": "0",
-     "j": "6",
+     "j": "7",
      "g": "0",
      "n": "0",
-     "p": "6",
+     "p": "7",
      "bp": "6",
-     "bc": "36",
-     "diff": "-30",
+     "bc": "40",
+     "diff": "-34",
      "forme": [
       "D",
       "D",
@@ -683,7 +683,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nREICHSTETT AS\nForfait\n3\n0\nROPPENHEIM SC\nSCHWEIGHOUSE FC\n28 nov.\n18:30\nGRIES FC"
+   "matchs_texte": "10ÈME JOURNÉE\n\nREICHSTETT AS\nForfait\n3\n0\nROPPENHEIM SC\nSCHWEIGHOUSE FC\n4\n0\nGRIES FC"
   },
   {
    "zone": "Départemental",
@@ -899,14 +899,14 @@
     {
      "rang": 1,
      "equipe": "FC Hilsenheim Féminines",
-     "pts": "18",
-     "j": "6",
-     "g": "6",
+     "pts": "21",
+     "j": "7",
+     "g": "7",
      "n": "0",
      "p": "0",
-     "bp": "46",
-     "bc": "8",
-     "diff": "38",
+     "bp": "50",
+     "bc": "9",
+     "diff": "41",
      "forme": [
       "V",
       "V",
@@ -919,19 +919,19 @@
      "rang": 2,
      "equipe": "US Dambach la Ville Féminines",
      "pts": "12",
-     "j": "6",
+     "j": "7",
      "g": "4",
      "n": "0",
-     "p": "2",
-     "bp": "30",
-     "bc": "8",
-     "diff": "22",
+     "p": "3",
+     "bp": "31",
+     "bc": "12",
+     "diff": "19",
      "forme": [
+      "D",
       "V",
       "V",
       "D",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -992,7 +992,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nENT. RC KINTZH SELES\n28 nov.\n18:30\nLIEPVRE C.S.\nHILSENHEIM FC\n28 nov.\n19:00\nDAMBACH/VILLE US"
+   "matchs_texte": "10ÈME JOURNÉE\n\nENT. RC KINTZH SELES\n28 nov.\n18:30\nLIEPVRE C.S.\nHILSENHEIM FC\n4\n1\nDAMBACH/VILLE US"
   },
   {
    "zone": "Départemental",
@@ -1406,14 +1406,14 @@
     {
      "rang": 1,
      "equipe": "Ernolsheim-Bruche Football Club Féminines",
-     "pts": "24",
-     "j": "9",
-     "g": "8",
+     "pts": "27",
+     "j": "10",
+     "g": "9",
      "n": "1",
      "p": "0",
-     "bp": "92",
+     "bp": "100",
      "bc": "1",
-     "diff": "91",
+     "diff": "99",
      "forme": [
       "V",
       "V",
@@ -1426,15 +1426,15 @@
      "rang": 2,
      "equipe": "AS Erstein Féminines",
      "pts": "21",
-     "j": "8",
+     "j": "9",
      "g": "7",
      "n": "1",
-     "p": "0",
+     "p": "1",
      "bp": "20",
-     "bc": "2",
-     "diff": "18",
+     "bc": "10",
+     "diff": "10",
      "forme": [
-      "V",
+      "D",
       "V",
       "V",
       "V",
@@ -1463,58 +1463,58 @@
     {
      "rang": 4,
      "equipe": "AS Holtzheim Féminines",
-     "pts": "13",
-     "j": "8",
-     "g": "4",
+     "pts": "16",
+     "j": "9",
+     "g": "5",
      "n": "2",
      "p": "2",
-     "bp": "14",
-     "bc": "20",
-     "diff": "-6",
+     "bp": "17",
+     "bc": "22",
+     "diff": "-5",
      "forme": [
+      "V",
       "V",
       "N",
       "D",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
      "rang": 5,
      "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
-     "pts": "12",
-     "j": "8",
-     "g": "4",
+     "pts": "15",
+     "j": "9",
+     "g": "5",
      "n": "1",
      "p": "3",
-     "bp": "16",
-     "bc": "20",
-     "diff": "-4",
+     "bp": "20",
+     "bc": "21",
+     "diff": "-1",
      "forme": [
+      "V",
       "V",
       "D",
       "V",
-      "N",
-      "V"
+      "N"
      ]
     },
     {
      "rang": 6,
      "equipe": "U.S.L. Duppigheim Féminines",
      "pts": "10",
-     "j": "9",
+     "j": "10",
      "g": "3",
      "n": "2",
-     "p": "4",
-     "bp": "20",
-     "bc": "26",
-     "diff": "-6",
+     "p": "5",
+     "bp": "22",
+     "bc": "29",
+     "diff": "-7",
      "forme": [
+      "D",
       "V",
       "V",
       "D",
-      "N",
-      "D"
+      "N"
      ]
     },
     {
@@ -1540,23 +1540,42 @@
      "rang": 8,
      "equipe": "AS Schoenau Féminines",
      "pts": "8",
-     "j": "8",
+     "j": "9",
      "g": "3",
      "n": "1",
-     "p": "4",
-     "bp": "10",
-     "bc": "22",
-     "diff": "-12",
+     "p": "5",
+     "bp": "11",
+     "bc": "26",
+     "diff": "-15",
      "forme": [
       "D",
       "D",
+      "D",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
      "rang": 9,
+     "equipe": "ES Haslach Urmatt Grendelbruch Féminines",
+     "pts": "5",
+     "j": "9",
+     "g": "1",
+     "n": "3",
+     "p": "5",
+     "bp": "5",
+     "bc": "21",
+     "diff": "-16",
+     "forme": [
+      "V",
+      "D",
+      "N",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 10,
      "equipe": "FA Illkirch Graffenstaden 2 Féminines",
      "pts": "4",
      "j": "10",
@@ -1569,13 +1588,13 @@
      "forme": [
       "D",
       "D",
+      "D",
       "V",
-      "N",
-      "D"
+      "N"
      ]
     },
     {
-     "rang": 10,
+     "rang": 11,
      "equipe": "AS Chatenois Féminines",
      "pts": "3",
      "j": "10",
@@ -1586,29 +1605,10 @@
      "bc": "1",
      "diff": "3",
      "forme": [
+      "V",
       "N",
       "N",
       "N",
-      "N",
-      "N"
-     ]
-    },
-    {
-     "rang": 11,
-     "equipe": "ES Haslach Urmatt Grendelbruch Féminines",
-     "pts": "2",
-     "j": "8",
-     "g": "0",
-     "n": "3",
-     "p": "5",
-     "bp": "2",
-     "bc": "19",
-     "diff": "-17",
-     "forme": [
-      "D",
-      "N",
-      "D",
-      "D",
       "N"
      ]
     },
@@ -1616,13 +1616,13 @@
      "rang": 12,
      "equipe": "FC Dangolsheim Féminines",
      "pts": "0",
-     "j": "7",
+     "j": "8",
      "g": "0",
      "n": "1",
-     "p": "6",
-     "bp": "2",
-     "bc": "47",
-     "diff": "-45",
+     "p": "7",
+     "bp": "4",
+     "bc": "50",
+     "diff": "-46",
      "forme": [
       "D",
       "D",
@@ -1632,7 +1632,7 @@
      ]
     }
    ],
-   "matchs_texte": "11ÈME JOURNÉE\n\nWOLXHEIM CS\nReporté\nGEISPOLSHEIM FC\nCHATENOIS AS\n28 nov.\n18:30\nILLKIRCH GRAFF. FA\nURMATT ENT HUG\n29 nov.\n13:30\nDANGOLSHEIM FC\nSTRG FCOSK06\n29 nov.\n13:30\nSCHOENAU\nERSTEIN AS\n29 nov.\n13:30\nERNO FC\nDUPPIGHEIM USL\n29 nov.\n14:00\nHOLTZHEIM AS"
+   "matchs_texte": "11ÈME JOURNÉE\n\nWOLXHEIM CS\nReporté\nGEISPOLSHEIM FC\nCHATENOIS AS\n4\n1\nILLKIRCH GRAFF. FA\nSTRG FCOSK06\n4\n1\nSCHOENAU\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS"
   },
   {
    "zone": "Départemental",
@@ -1755,39 +1755,39 @@
     },
     {
      "rang": 7,
-     "equipe": "Football Club Pays Rhénan Féminines",
-     "pts": "4",
-     "j": "8",
-     "g": "1",
-     "n": "1",
-     "p": "6",
-     "bp": "9",
-     "bc": "33",
-     "diff": "-24",
+     "equipe": "US Pfetterhouse Féminines",
+     "pts": "6",
+     "j": "7",
+     "g": "2",
+     "n": "0",
+     "p": "5",
+     "bp": "15",
+     "bc": "23",
+     "diff": "-8",
      "forme": [
-      "D",
-      "D",
       "V",
+      "D",
+      "D",
       "D",
       "D"
      ]
     },
     {
      "rang": 8,
-     "equipe": "US Pfetterhouse Féminines",
-     "pts": "3",
-     "j": "6",
+     "equipe": "Football Club Pays Rhénan Féminines",
+     "pts": "4",
+     "j": "9",
      "g": "1",
-     "n": "0",
-     "p": "5",
-     "bp": "12",
-     "bc": "22",
-     "diff": "-10",
+     "n": "1",
+     "p": "7",
+     "bp": "10",
+     "bc": "36",
+     "diff": "-26",
      "forme": [
       "D",
       "D",
       "D",
-      "D",
+      "V",
       "D"
      ]
     },
@@ -2162,14 +2162,14 @@
     {
      "rang": 1,
      "equipe": "FC 1926 Pfastatt U15 Féminines",
-     "pts": "24",
-     "j": "8",
-     "g": "8",
+     "pts": "27",
+     "j": "9",
+     "g": "9",
      "n": "0",
      "p": "0",
-     "bp": "30",
+     "bp": "33",
      "bc": "2",
-     "diff": "28",
+     "diff": "31",
      "forme": [
       "V",
       "V",
@@ -2181,76 +2181,76 @@
     {
      "rang": 2,
      "equipe": "AS Strasbourg U15 Féminines",
-     "pts": "19",
-     "j": "9",
-     "g": "6",
+     "pts": "22",
+     "j": "10",
+     "g": "7",
      "n": "1",
      "p": "2",
-     "bp": "35",
-     "bc": "14",
-     "diff": "21",
+     "bp": "41",
+     "bc": "18",
+     "diff": "23",
      "forme": [
       "V",
       "V",
-      "N",
       "V",
+      "N",
       "V"
      ]
     },
     {
      "rang": 3,
      "equipe": "AS Illzach Modenheim U15 Féminines",
-     "pts": "17",
-     "j": "9",
-     "g": "5",
+     "pts": "20",
+     "j": "10",
+     "g": "6",
      "n": "2",
      "p": "2",
-     "bp": "25",
+     "bp": "26",
      "bc": "19",
-     "diff": "6",
+     "diff": "7",
      "forme": [
+      "V",
       "V",
       "D",
       "N",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
      "rang": 4,
      "equipe": "AS Erstein U15 Féminines",
-     "pts": "14",
-     "j": "10",
-     "g": "4",
+     "pts": "17",
+     "j": "11",
+     "g": "5",
      "n": "2",
      "p": "4",
-     "bp": "13",
-     "bc": "17",
-     "diff": "-4",
+     "bp": "18",
+     "bc": "18",
+     "diff": "0",
      "forme": [
+      "V",
       "D",
       "V",
       "V",
-      "D",
-      "N"
+      "D"
      ]
     },
     {
      "rang": 5,
      "equipe": "FC Vendenheim 2 U15 Féminines",
      "pts": "13",
-     "j": "9",
+     "j": "10",
      "g": "4",
      "n": "1",
-     "p": "4",
+     "p": "5",
      "bp": "20",
-     "bc": "19",
-     "diff": "1",
+     "bc": "22",
+     "diff": "-2",
      "forme": [
-      "V",
       "D",
       "V",
       "D",
+      "V",
       "D"
      ]
     },
@@ -2258,51 +2258,51 @@
      "rang": 6,
      "equipe": "AS Coteaux Mulhouse U15 Féminines",
      "pts": "11",
-     "j": "9",
+     "j": "10",
      "g": "3",
      "n": "2",
-     "p": "4",
+     "p": "5",
      "bp": "11",
-     "bc": "15",
-     "diff": "-4",
+     "bc": "16",
+     "diff": "-5",
      "forme": [
+      "D",
       "D",
       "V",
       "V",
-      "N",
-      "D"
+      "N"
      ]
     },
     {
      "rang": 7,
      "equipe": "Ernolsheim-Bruche Football Club U15 Féminines",
      "pts": "6",
-     "j": "10",
+     "j": "11",
      "g": "2",
      "n": "0",
-     "p": "8",
-     "bp": "9",
-     "bc": "36",
-     "diff": "-27",
+     "p": "9",
+     "bp": "13",
+     "bc": "42",
+     "diff": "-29",
      "forme": [
       "D",
       "D",
       "D",
       "D",
-      "V"
+      "D"
      ]
     },
     {
      "rang": 8,
      "equipe": "Stadium Racing Colmar U15 Féminines",
      "pts": "-1",
-     "j": "8",
+     "j": "9",
      "g": "0",
      "n": "0",
-     "p": "7",
-     "bp": "6",
-     "bc": "27",
-     "diff": "-21",
+     "p": "8",
+     "bp": "7",
+     "bc": "32",
+     "diff": "-25",
      "forme": [
       "D",
       "D",
@@ -2415,7 +2415,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nHOENHEIM SR\n2\n3\nSOAS ENT. ASL ROB\nDRUSENHEIM FC\n28 nov.\n15:30\nHOHENGOEFT"
+   "matchs_texte": "10ÈME JOURNÉE\n\nHOENHEIM SR\n2\n3\nSOAS ENT. ASL ROB\nDRUSENHEIM FC\nForfait\n3\n0\nHOHENGOEFT"
   },
   {
    "zone": "Départemental",
@@ -2791,20 +2791,20 @@
     {
      "rang": 1,
      "equipe": "Union Sportive de Trois-Maisons Phalsbourg",
-     "pts": "23",
-     "j": "9",
-     "g": "7",
+     "pts": "26",
+     "j": "10",
+     "g": "8",
      "n": "2",
      "p": "0",
-     "bp": "33",
-     "bc": "11",
-     "diff": "22",
+     "bp": "36",
+     "bc": "12",
+     "diff": "24",
      "forme": [
+      "V",
       "N",
       "V",
       "V",
-      "N",
-      "V"
+      "N"
      ]
     },
     {
@@ -2830,18 +2830,18 @@
      "rang": 3,
      "equipe": "FR Haguenau U15 Féminines",
      "pts": "13",
-     "j": "8",
+     "j": "9",
      "g": "4",
      "n": "1",
-     "p": "3",
-     "bp": "15",
-     "bc": "10",
-     "diff": "5",
+     "p": "4",
+     "bp": "16",
+     "bc": "13",
+     "diff": "3",
      "forme": [
+      "D",
       "V",
       "N",
       "D",
-      "V",
       "V"
      ]
     },
@@ -2903,7 +2903,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nSARREBOURG FC\n12\n0\nKOMETRIB SJ\nOHLUNGEN AS\n1\n0\nBRUMATH SS\nHAGUENAU FCSR\n28 nov.\n13:30\nUnion Sportive de Trois-Maisons"
+   "matchs_texte": "10ÈME JOURNÉE\n\nSARREBOURG FC\n12\n0\nKOMETRIB SJ\nOHLUNGEN AS\n1\n0\nBRUMATH SS\nHAGUENAU FCSR\n1\n3\nUnion Sportive de Trois-Maisons"
   },
   {
    "zone": "Départemental",
@@ -2922,10 +2922,10 @@
      "bc": "19",
      "diff": "-1",
      "forme": [
-      "D",
       "V",
       "D",
       "V",
+      "D",
       "V"
      ]
     },
@@ -2979,9 +2979,9 @@
      "bc": "18",
      "diff": "-7",
      "forme": [
+      "D",
       "V",
       "N",
-      "D",
       "D",
       "D"
      ]
@@ -3108,7 +3108,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nHABSHEIM FC\n1\n0\nAS Blodelsheim\nALSASUD\n29 nov.\n09:00\nZILLISHEIM SS"
+   "matchs_texte": "10ÈME JOURNÉE\n\nHABSHEIM FC\n1\n0\nAS Blodelsheim\nALSASUD\nReporté\nZILLISHEIM SS"
   },
   {
    "zone": "Départemental",
@@ -3354,39 +3354,39 @@
     {
      "rang": 3,
      "equipe": "US Oberlauterbach U13 Féminines",
-     "pts": "15",
-     "j": "9",
-     "g": "5",
+     "pts": "18",
+     "j": "10",
+     "g": "6",
      "n": "0",
      "p": "4",
-     "bp": "15",
-     "bc": "13",
-     "diff": "2",
+     "bp": "19",
+     "bc": "14",
+     "diff": "5",
      "forme": [
+      "V",
       "D",
       "D",
       "V",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
      "rang": 4,
      "equipe": "AS Kilstett U13 Féminines",
      "pts": "10",
-     "j": "8",
+     "j": "9",
      "g": "3",
      "n": "1",
-     "p": "4",
-     "bp": "12",
-     "bc": "21",
-     "diff": "-9",
+     "p": "5",
+     "bp": "13",
+     "bc": "25",
+     "diff": "-12",
      "forme": [
       "D",
       "D",
+      "D",
       "N",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -3428,7 +3428,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nVENDENHEIM FC\nForfait\n3\n0\nHAGUENAU FCSR\nALLIANCE BASSE ZORN\n1\n16\nENT.ESPOIR 24\nOBERLAUTERBACH US\n28 nov.\n14:00\nKILSTETT AS"
+   "matchs_texte": "10ÈME JOURNÉE\n\nVENDENHEIM FC\nForfait\n3\n0\nHAGUENAU FCSR\nALLIANCE BASSE ZORN\n1\n16\nENT.ESPOIR 24\nOBERLAUTERBACH US\n4\n1\nKILSTETT AS"
   },
   {
    "zone": "Départemental",
@@ -3456,6 +3456,25 @@
     },
     {
      "rang": 2,
+     "equipe": "Kometrib Section Jeunesse U13 Féminines",
+     "pts": "15",
+     "j": "8",
+     "g": "5",
+     "n": "0",
+     "p": "3",
+     "bp": "47",
+     "bc": "26",
+     "diff": "21",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
      "equipe": "FC Sarrebourg U13 Féminines",
      "pts": "15",
      "j": "8",
@@ -3474,45 +3493,7 @@
      ]
     },
     {
-     "rang": 3,
-     "equipe": "Kometrib Section Jeunesse U13 Féminines",
-     "pts": "12",
-     "j": "7",
-     "g": "4",
-     "n": "0",
-     "p": "3",
-     "bp": "35",
-     "bc": "24",
-     "diff": "11",
-     "forme": [
-      "D",
-      "D",
-      "V",
-      "V",
-      "D"
-     ]
-    },
-    {
      "rang": 4,
-     "equipe": "Zornthal FC U13 Féminines",
-     "pts": "1",
-     "j": "6",
-     "g": "0",
-     "n": "1",
-     "p": "5",
-     "bp": "10",
-     "bc": "57",
-     "diff": "-47",
-     "forme": [
-      "D",
-      "D",
-      "N",
-      "D",
-      "D"
-     ]
-    },
-    {
-     "rang": 5,
      "equipe": "FC Monswiller U13 Féminines",
      "pts": "1",
      "j": "6",
@@ -3529,9 +3510,28 @@
       "D",
       "D"
      ]
+    },
+    {
+     "rang": 5,
+     "equipe": "Zornthal FC U13 Féminines",
+     "pts": "1",
+     "j": "7",
+     "g": "0",
+     "n": "1",
+     "p": "6",
+     "bp": "12",
+     "bc": "69",
+     "diff": "-57",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "N",
+      "D"
+     ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nMONSWILLER FC\nReporté\nENT.ESPOIR 24\nKOMETRIB SJ\n28 nov.\n15:15\nZORNTHAL FC"
+   "matchs_texte": "10ÈME JOURNÉE\n\nMONSWILLER FC\nReporté\nENT.ESPOIR 24\nKOMETRIB SJ\n12\n2\nZORNTHAL FC"
   },
   {
    "zone": "Départemental",
@@ -3541,37 +3541,37 @@
     {
      "rang": 1,
      "equipe": "AS Musau Strasbourg U13 Féminines",
-     "pts": "25",
-     "j": "9",
-     "g": "8",
+     "pts": "28",
+     "j": "10",
+     "g": "9",
      "n": "1",
      "p": "0",
-     "bp": "63",
+     "bp": "67",
      "bc": "6",
-     "diff": "57",
+     "diff": "61",
      "forme": [
       "V",
       "V",
-      "N",
       "V",
+      "N",
       "V"
      ]
     },
     {
      "rang": 2,
      "equipe": "AS Strasbourg U13 Féminines",
-     "pts": "19",
-     "j": "8",
-     "g": "6",
+     "pts": "22",
+     "j": "9",
+     "g": "7",
      "n": "1",
      "p": "1",
-     "bp": "38",
+     "bp": "50",
      "bc": "12",
-     "diff": "26",
+     "diff": "38",
      "forme": [
       "V",
-      "N",
       "V",
+      "N",
       "V",
       "V"
      ]
@@ -3580,18 +3580,18 @@
      "rang": 3,
      "equipe": "Ste Ouvriere Arts S Robertsau U13 Féminines",
      "pts": "15",
-     "j": "7",
+     "j": "8",
      "g": "5",
      "n": "0",
-     "p": "2",
+     "p": "3",
      "bp": "44",
-     "bc": "21",
-     "diff": "23",
+     "bc": "25",
+     "diff": "19",
      "forme": [
+      "D",
       "V",
       "V",
       "D",
-      "V",
       "V"
      ]
     },
@@ -3637,23 +3637,23 @@
      "rang": 6,
      "equipe": "SR Hoenheim U13 Féminines",
      "pts": "1",
-     "j": "8",
+     "j": "9",
      "g": "0",
      "n": "1",
-     "p": "7",
+     "p": "8",
      "bp": "11",
-     "bc": "57",
-     "diff": "-46",
+     "bc": "69",
+     "diff": "-58",
      "forme": [
-      "N",
       "D",
+      "N",
       "D",
       "D",
       "D"
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nSTRG NEUDORF AS\n1\n0\nSCHILTIGHEIM SC\nHOENHEIM SR\n28 nov.\n12:30\nSTRASBOURG AS\nMUSAU STRASBOURG\n28 nov.\n15:00\nSOAS ENT. ASL ROB"
+   "matchs_texte": "10ÈME JOURNÉE\n\nSTRG NEUDORF AS\n1\n0\nSCHILTIGHEIM SC\nHOENHEIM SR\n0\n12\nSTRASBOURG AS\nMUSAU STRASBOURG\n4\n0\nSOAS ENT. ASL ROB"
   },
   {
    "zone": "Départemental",
@@ -3782,14 +3782,14 @@
     {
      "rang": 1,
      "equipe": "AS Erstein U13 Féminines",
-     "pts": "24",
-     "j": "8",
-     "g": "8",
+     "pts": "27",
+     "j": "9",
+     "g": "9",
      "n": "0",
      "p": "0",
-     "bp": "82",
+     "bp": "90",
      "bc": "3",
-     "diff": "79",
+     "diff": "87",
      "forme": [
       "V",
       "V",
@@ -3820,18 +3820,18 @@
     {
      "rang": 3,
      "equipe": "US Hindisheim U13 Féminines",
-     "pts": "15",
-     "j": "9",
+     "pts": "16",
+     "j": "10",
      "g": "5",
-     "n": "0",
+     "n": "1",
      "p": "4",
-     "bp": "30",
-     "bc": "31",
+     "bp": "33",
+     "bc": "34",
      "diff": "-1",
      "forme": [
+      "N",
       "D",
       "D",
-      "V",
       "V",
       "V"
      ]
@@ -3840,36 +3840,36 @@
      "rang": 4,
      "equipe": "FA Illkirch Graffenstaden U13 Féminines",
      "pts": "10",
-     "j": "9",
+     "j": "10",
      "g": "3",
      "n": "1",
-     "p": "5",
+     "p": "6",
      "bp": "12",
-     "bc": "25",
-     "diff": "-13",
+     "bc": "33",
+     "diff": "-21",
      "forme": [
+      "D",
       "V",
       "D",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
      "rang": 5,
      "equipe": "FC Lingolsheim U13 Féminines",
-     "pts": "8",
-     "j": "9",
+     "pts": "9",
+     "j": "10",
      "g": "3",
-     "n": "0",
+     "n": "1",
      "p": "5",
-     "bp": "20",
-     "bc": "51",
+     "bp": "23",
+     "bc": "54",
      "diff": "-31",
      "forme": [
+      "N",
       "D",
       "V",
-      "D",
       "D",
       "D"
      ]
@@ -3894,7 +3894,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nSTRASBOURG SUD GF\n1\n10\nZELLWILLER SR\nILLKIRCH GRAFF. FA\n28 nov.\n13:30\nERSTEIN AS\nLINGOLSHEIM FC\n28 nov.\n13:30\nHINDI ENT. KRAUT"
+   "matchs_texte": "10ÈME JOURNÉE\n\nSTRASBOURG SUD GF\n1\n10\nZELLWILLER SR\nILLKIRCH GRAFF. FA\n0\n8\nERSTEIN AS\nLINGOLSHEIM FC\n3\n3\nHINDI ENT. KRAUT"
   },
   {
    "zone": "Départemental",
@@ -3923,14 +3923,14 @@
     {
      "rang": 2,
      "equipe": "FC Artolsheim U13 Féminines",
-     "pts": "21",
-     "j": "8",
-     "g": "7",
+     "pts": "24",
+     "j": "9",
+     "g": "8",
      "n": "0",
      "p": "1",
-     "bp": "55",
-     "bc": "13",
-     "diff": "42",
+     "bp": "67",
+     "bc": "14",
+     "diff": "53",
      "forme": [
       "V",
       "V",
@@ -3943,19 +3943,19 @@
      "rang": 3,
      "equipe": "FC Bennwihr U13 Féminines",
      "pts": "15",
-     "j": "9",
+     "j": "10",
      "g": "4",
      "n": "3",
-     "p": "2",
-     "bp": "38",
-     "bc": "23",
-     "diff": "15",
+     "p": "3",
+     "bp": "39",
+     "bc": "35",
+     "diff": "4",
      "forme": [
+      "D",
       "N",
       "V",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -4016,7 +4016,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nCOLMAR SR FA\n3\n0\nWETTOLSHEIM F.C.\nFC ARTOLSHEIM - ASM\n28 nov.\n13:30\nBENNWIHR F.C\nCANTON VERT A.S.\n28 nov.\n15:30\nSELESTAT SC"
+   "matchs_texte": "10ÈME JOURNÉE\n\nCOLMAR SR FA\n3\n0\nWETTOLSHEIM F.C.\nFC ARTOLSHEIM - ASM\n12\n1\nBENNWIHR F.C\nCANTON VERT A.S.\nForfait\n3\n0\nSELESTAT SC"
   },
   {
    "zone": "Départemental",
@@ -4026,14 +4026,14 @@
     {
      "rang": 1,
      "equipe": "FC Rouffach U13 Féminines",
-     "pts": "21",
-     "j": "7",
-     "g": "7",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
      "n": "0",
      "p": "0",
-     "bp": "99",
-     "bc": "4",
-     "diff": "95",
+     "bp": "111",
+     "bc": "6",
+     "diff": "105",
      "forme": [
       "V",
       "V",
@@ -4046,19 +4046,19 @@
      "rang": 2,
      "equipe": "Agiir Florival 2 U13 Féminines",
      "pts": "12",
-     "j": "6",
+     "j": "7",
      "g": "4",
      "n": "0",
-     "p": "2",
-     "bp": "45",
-     "bc": "14",
-     "diff": "31",
+     "p": "3",
+     "bp": "47",
+     "bc": "26",
+     "diff": "21",
      "forme": [
-      "V",
-      "V",
-      "V",
       "D",
-      "V"
+      "V",
+      "V",
+      "V",
+      "D"
      ]
     },
     {
@@ -4138,7 +4138,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nMULH. BOURTZWILLER\nForfait\n0\n0\nRC Mulhouse\nROUFFACH FC\n28 nov.\n15:00\nAGIIR FLORIVAL\nUS Azzurri Mulhouse\n05 déc.\n12:00\nBLODELSHEIM BANTZ US"
+   "matchs_texte": "10ÈME JOURNÉE\n\nMULH. BOURTZWILLER\nForfait\n0\n0\nRC Mulhouse\nROUFFACH FC\n12\n2\nAGIIR FLORIVAL\nUS Azzurri Mulhouse\n05 déc.\n12:00\nBLODELSHEIM BANTZ US"
   },
   {
    "zone": "Départemental",
