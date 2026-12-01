@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-30T16:36:28.862474Z",
+ "mis_a_jour": "2026-12-01T23:32:25.044162Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -896,104 +896,8 @@
    "zone": "Départemental",
    "nom": "Fém à 8 District 2 Alsace - POULE E - Phase 1",
    "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-e-phase-1-qqty",
-   "classement": [
-    {
-     "rang": 1,
-     "equipe": "FC Hilsenheim Féminines",
-     "pts": "21",
-     "j": "7",
-     "g": "7",
-     "n": "0",
-     "p": "0",
-     "bp": "50",
-     "bc": "9",
-     "diff": "41",
-     "forme": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ]
-    },
-    {
-     "rang": 2,
-     "equipe": "US Dambach la Ville Féminines",
-     "pts": "12",
-     "j": "7",
-     "g": "4",
-     "n": "0",
-     "p": "3",
-     "bp": "31",
-     "bc": "12",
-     "diff": "19",
-     "forme": [
-      "D",
-      "V",
-      "V",
-      "D",
-      "V"
-     ]
-    },
-    {
-     "rang": 3,
-     "equipe": "CS Liepvre Féminines",
-     "pts": "10",
-     "j": "6",
-     "g": "3",
-     "n": "1",
-     "p": "2",
-     "bp": "32",
-     "bc": "19",
-     "diff": "13",
-     "forme": [
-      "D",
-      "N",
-      "V",
-      "D",
-      "V"
-     ]
-    },
-    {
-     "rang": 4,
-     "equipe": "FC Grussenheim",
-     "pts": "7",
-     "j": "7",
-     "g": "2",
-     "n": "1",
-     "p": "4",
-     "bp": "13",
-     "bc": "44",
-     "diff": "-31",
-     "forme": [
-      "D",
-      "V",
-      "N",
-      "D",
-      "V"
-     ]
-    },
-    {
-     "rang": 5,
-     "equipe": "RC 1922 Kintzheim 2 Féminines",
-     "pts": "0",
-     "j": "7",
-     "g": "0",
-     "n": "0",
-     "p": "7",
-     "bp": "11",
-     "bc": "53",
-     "diff": "-42",
-     "forme": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "D"
-     ]
-    }
-   ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nENT. RC KINTZH SELES\n28 nov.\n18:30\nLIEPVRE C.S.\nHILSENHEIM FC\n4\n1\nDAMBACH/VILLE US"
+   "classement": [],
+   "matchs_texte": ""
   },
   {
    "zone": "Départemental",
@@ -1125,39 +1029,39 @@
     {
      "rang": 2,
      "equipe": "FC 1926 Pfastatt 2 Féminines",
-     "pts": "12",
-     "j": "6",
+     "pts": "11",
+     "j": "7",
      "g": "4",
      "n": "0",
-     "p": "2",
+     "p": "3",
      "bp": "17",
-     "bc": "9",
-     "diff": "8",
+     "bc": "12",
+     "diff": "5",
      "forme": [
+      "N",
       "D",
       "V",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
      "rang": 3,
      "equipe": "FC Staffelfelden",
-     "pts": "9",
-     "j": "6",
+     "pts": "8",
+     "j": "7",
      "g": "3",
      "n": "0",
-     "p": "3",
+     "p": "4",
      "bp": "22",
-     "bc": "17",
-     "diff": "5",
+     "bc": "20",
+     "diff": "2",
      "forme": [
+      "N",
       "V",
       "D",
       "D",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -1581,11 +1485,11 @@
      "pts": "4",
      "j": "10",
      "g": "1",
-     "n": "1",
-     "p": "8",
-     "bp": "6",
-     "bc": "34",
-     "diff": "-28",
+     "n": "2",
+     "p": "7",
+     "bp": "5",
+     "bc": "30",
+     "diff": "-25",
      "forme": [
       "D",
       "D",
@@ -1597,14 +1501,14 @@
     {
      "rang": 11,
      "equipe": "AS Chatenois Féminines",
-     "pts": "3",
+     "pts": "0",
      "j": "10",
-     "g": "1",
-     "n": "9",
+     "g": "0",
+     "n": "10",
      "p": "0",
-     "bp": "4",
-     "bc": "1",
-     "diff": "3",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
      "forme": [
       "V",
       "N",
@@ -1838,7 +1742,7 @@
    "nom": "Coupe d'Alsace Féminines à 11 - Unique - 1",
    "url": "https://scorenco.com/football/competitions/coupe-dalsace-feminines-a-11-unique-1-r88b",
    "classement": [],
-   "matchs_texte": "2ÈME JOURNÉE\n\nDUPPIGHEIM USL\n2\n2\n\nTAB : 4 - 5\n\nHABSHEIM FC\nST ETIENNE SELTZ FC\n1\n6\nESPOIR 24\nMUSAU STRASBOURG\n2\n1\nHUNSPACH AS\nMUSSIG AS\n3\n4\nMUESPACH ENT. AMO\nGRIES FC\n1\n0\nWOLXHEIM CS\nURMATT ENT HUG\nForfait\n0\n3\nERNO FC\nSELESTAT SC\n1\n5\nKOETZINGUE ASL\nHAGUENAU FCSR\n2\n1\nSTRG FCOSK06\nGEISPOLSHEIM FC\n2\n1\nHOLTZHEIM AS\nFC Saint-Louis Neuweg\n21 févr.\n14:00\nMULHOUSE AZZURRI US\nHEIMSBRUNN A.S.\n21 févr.\n14:00\nDUTTL. ENT. HINDIS."
+   "matchs_texte": "2ÈME JOURNÉE\n\nDUPPIGHEIM USL\n2\n2\n\nTAB : 4 - 5\n\nHABSHEIM FC\nST ETIENNE SELTZ FC\n1\n6\nESPOIR 24\nMUSAU STRASBOURG\n2\n1\nHUNSPACH AS\nMUSSIG AS\n3\n4\nMUESPACH ENT. AMO\nGRIES FC\n1\n0\nWOLXHEIM CS\nURMATT ENT HUG\nForfait\n0\n3\nERNO FC\nSELESTAT SC\n1\n5\nKOETZINGUE ASL\nHAGUENAU FCSR\n2\n1\nSTRG FCOSK06\nGEISPOLSHEIM FC\n2\n1\nHOLTZHEIM AS\nDUTTL. ENT. HINDIS.\n21 févr.\n14:00\nHEIMSBRUNN A.S.\nFC Saint-Louis Neuweg\n21 févr.\n14:00\nMULHOUSE AZZURRI US"
   },
   {
    "zone": "Départemental",
@@ -2050,7 +1954,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nMUNSTER A.S.\n2\n5\nILLKIRCH GRAFF. FA\nAS Musau Strasbourg\n28 nov.\n15:00\nSTRASBOURG SUD GF"
+   "matchs_texte": "10ÈME JOURNÉE\n\nMUNSTER A.S.\n2\n5\nILLKIRCH GRAFF. FA\nAS Musau Strasbourg\n09 déc.\n18:30\nSTRASBOURG SUD GF"
   },
   {
    "zone": "Départemental",
@@ -2999,6 +2903,7 @@
      "bc": "28",
      "diff": "-18",
      "forme": [
+      "D",
       "D",
       "D",
       "V",
