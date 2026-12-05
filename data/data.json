@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T14:00:29.747215Z",
+ "mis_a_jour": "2026-12-05T23:45:10.011170Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -508,14 +508,14 @@
     {
      "rang": 2,
      "equipe": "ES Morsbronn les Bains Féminines",
-     "pts": "15",
-     "j": "7",
-     "g": "5",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
      "n": "0",
      "p": "2",
-     "bp": "37",
+     "bp": "40",
      "bc": "10",
-     "diff": "27",
+     "diff": "30",
      "forme": [
       "D",
       "V",
@@ -527,14 +527,14 @@
     {
      "rang": 3,
      "equipe": "US Gumbrechtshoffen Féminines",
-     "pts": "9",
-     "j": "6",
+     "pts": "8",
+     "j": "7",
      "g": "3",
      "n": "0",
      "p": "3",
      "bp": "11",
-     "bc": "17",
-     "diff": "-6",
+     "bc": "20",
+     "diff": "-9",
      "forme": [
       "V",
       "D",
@@ -695,17 +695,17 @@
      "rang": 1,
      "equipe": "Union Sportive Egalitaire Féminines",
      "pts": "17",
-     "j": "7",
+     "j": "8",
      "g": "5",
      "n": "2",
-     "p": "0",
-     "bp": "37",
-     "bc": "10",
-     "diff": "27",
+     "p": "1",
+     "bp": "39",
+     "bc": "13",
+     "diff": "26",
      "forme": [
+      "D",
       "N",
       "N",
-      "V",
       "V",
       "V"
      ]
@@ -731,6 +731,25 @@
     },
     {
      "rang": 3,
+     "equipe": "AS Hohengoeft Féminines",
+     "pts": "10",
+     "j": "7",
+     "g": "3",
+     "n": "1",
+     "p": "3",
+     "bp": "14",
+     "bc": "22",
+     "diff": "-8",
+     "forme": [
+      "V",
+      "N",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "FC Lixhausen Féminines",
      "pts": "8",
      "j": "7",
@@ -746,25 +765,6 @@
       "D",
       "D",
       "D"
-     ]
-    },
-    {
-     "rang": 4,
-     "equipe": "AS Hohengoeft Féminines",
-     "pts": "7",
-     "j": "6",
-     "g": "2",
-     "n": "1",
-     "p": "3",
-     "bp": "11",
-     "bc": "20",
-     "diff": "-9",
-     "forme": [
-      "N",
-      "D",
-      "D",
-      "D",
-      "V"
      ]
     },
     {
@@ -1875,13 +1875,13 @@
      "rang": 2,
      "equipe": "CS Neuhof Strasbourg U18 Féminines",
      "pts": "12",
-     "j": "7",
+     "j": "8",
      "g": "4",
      "n": "0",
-     "p": "3",
-     "bp": "22",
-     "bc": "17",
-     "diff": "5",
+     "p": "4",
+     "bp": "24",
+     "bc": "21",
+     "diff": "3",
      "forme": [
       "D",
       "V",
@@ -1892,6 +1892,25 @@
     },
     {
      "rang": 3,
+     "equipe": "AS Kilstett U18 Féminines",
+     "pts": "11",
+     "j": "7",
+     "g": "3",
+     "n": "2",
+     "p": "2",
+     "bp": "30",
+     "bc": "20",
+     "diff": "10",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "LA Wantzenau FC U18 Féminines",
      "pts": "6",
      "j": "6",
@@ -1910,36 +1929,18 @@
      ]
     },
     {
-     "rang": 4,
-     "equipe": "AS Kilstett U18 Féminines",
-     "pts": "5",
-     "j": "5",
-     "g": "1",
-     "n": "2",
-     "p": "2",
-     "bp": "16",
-     "bc": "18",
-     "diff": "-2",
-     "forme": [
-      "V",
-      "D",
-      "D",
-      "N",
-      "N"
-     ]
-    },
-    {
      "rang": 5,
      "equipe": "AS Hohengoeft U18 Féminines",
      "pts": "0",
-     "j": "5",
+     "j": "6",
      "g": "0",
      "n": "1",
-     "p": "3",
+     "p": "4",
      "bp": "5",
-     "bc": "34",
-     "diff": "-29",
+     "bc": "44",
+     "diff": "-39",
      "forme": [
+      "D",
       "D",
       "D",
       "N",
@@ -2059,6 +2060,25 @@
    "classement": [
     {
      "rang": 1,
+     "equipe": "Groupement des Enfants de la Porte d'Alsace U18 Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "19",
+     "bc": "10",
+     "diff": "9",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
      "equipe": "Football Club Rosenau 1946 U18 Féminines",
      "pts": "16",
      "j": "6",
@@ -2074,25 +2094,6 @@
       "V",
       "V",
       "V"
-     ]
-    },
-    {
-     "rang": 2,
-     "equipe": "Groupement des Enfants de la Porte d'Alsace U18 Féminines",
-     "pts": "15",
-     "j": "7",
-     "g": "5",
-     "n": "0",
-     "p": "2",
-     "bp": "16",
-     "bc": "9",
-     "diff": "7",
-     "forme": [
-      "V",
-      "D",
-      "V",
-      "V",
-      "D"
      ]
     },
     {
@@ -2137,19 +2138,19 @@
      "rang": 5,
      "equipe": "US Pfetterhouse U18 Féminines",
      "pts": "3",
-     "j": "6",
+     "j": "7",
      "g": "1",
      "n": "0",
-     "p": "5",
-     "bp": "9",
-     "bc": "23",
-     "diff": "-14",
+     "p": "6",
+     "bp": "10",
+     "bc": "26",
+     "diff": "-16",
      "forme": [
       "D",
       "D",
       "D",
-      "V",
-      "D"
+      "D",
+      "V"
      ]
     }
    ],
@@ -2229,11 +2230,11 @@
      "bc": "18",
      "diff": "0",
      "forme": [
+      "N",
       "V",
       "D",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -2286,7 +2287,7 @@
      "bc": "42",
      "diff": "-29",
      "forme": [
-      "D",
+      "N",
       "D",
       "D",
       "D",
@@ -2482,17 +2483,17 @@
     },
     {
      "rang": 4,
-     "equipe": "FC Lingolsheim",
-     "pts": "3",
-     "j": "7",
-     "g": "0",
+     "equipe": "Groupement Féminin Strasbourg Sud U15 Féminines",
+     "pts": "6",
+     "j": "8",
+     "g": "1",
      "n": "3",
      "p": "4",
-     "bp": "9",
-     "bc": "23",
-     "diff": "-14",
+     "bp": "22",
+     "bc": "38",
+     "diff": "-16",
      "forme": [
-      "D",
+      "V",
       "N",
       "D",
       "D",
@@ -2501,21 +2502,21 @@
     },
     {
      "rang": 5,
-     "equipe": "Groupement Féminin Strasbourg Sud U15 Féminines",
+     "equipe": "FC Lingolsheim",
      "pts": "3",
-     "j": "7",
+     "j": "8",
      "g": "0",
      "n": "3",
-     "p": "4",
-     "bp": "20",
-     "bc": "37",
-     "diff": "-17",
+     "p": "5",
+     "bp": "10",
+     "bc": "25",
+     "diff": "-15",
      "forme": [
+      "D",
+      "D",
       "N",
       "D",
-      "D",
-      "D",
-      "N"
+      "D"
      ]
     },
     {
@@ -2660,7 +2661,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nR.C. CORCIEUX\n7\n0\nBENNWIHR F.C\nSELESTAT SC\n8\n0\nROUFFACH FC\nBUHL FC\n05 déc.\n13:30\nWETTOLSHEIM F.C."
+   "matchs_texte": "10ÈME JOURNÉE\n\nR.C. CORCIEUX\n7\n0\nBENNWIHR F.C\nSELESTAT SC\n8\n0\nROUFFACH FC\nBUHL FC\nReporté\nWETTOLSHEIM F.C."
   },
   {
    "zone": "Départemental",
@@ -2829,6 +2830,25 @@
     },
     {
      "rang": 3,
+     "equipe": "FR Haguenau U15 Féminines",
+     "pts": "16",
+     "j": "10",
+     "g": "5",
+     "n": "1",
+     "p": "4",
+     "bp": "19",
+     "bc": "13",
+     "diff": "6",
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "AS Ohlungen U15 Féminines",
      "pts": "16",
      "j": "10",
@@ -2847,35 +2867,16 @@
      ]
     },
     {
-     "rang": 4,
-     "equipe": "FR Haguenau U15 Féminines",
-     "pts": "13",
-     "j": "9",
-     "g": "4",
-     "n": "1",
-     "p": "4",
-     "bp": "16",
-     "bc": "13",
-     "diff": "3",
-     "forme": [
-      "D",
-      "V",
-      "N",
-      "D",
-      "V"
-     ]
-    },
-    {
      "rang": 5,
      "equipe": "Société Sportive Brumath U15 Féminines",
-     "pts": "3",
-     "j": "9",
+     "pts": "2",
+     "j": "10",
      "g": "1",
      "n": "1",
      "p": "6",
      "bp": "10",
-     "bc": "29",
-     "diff": "-19",
+     "bc": "32",
+     "diff": "-22",
      "forme": [
       "D",
       "V",
@@ -2914,20 +2915,20 @@
     {
      "rang": 1,
      "equipe": "U.S.L. Duppigheim U15 Féminines",
-     "pts": "18",
-     "j": "9",
-     "g": "6",
+     "pts": "21",
+     "j": "10",
+     "g": "7",
      "n": "0",
      "p": "3",
-     "bp": "18",
+     "bp": "32",
      "bc": "19",
-     "diff": "-1",
+     "diff": "13",
      "forme": [
       "V",
-      "D",
       "V",
       "D",
-      "V"
+      "V",
+      "D"
      ]
     },
     {
@@ -2953,18 +2954,18 @@
      "rang": 3,
      "equipe": "AS Muttersholtz U15 Féminines",
      "pts": "9",
-     "j": "8",
+     "j": "9",
      "g": "3",
      "n": "0",
-     "p": "5",
+     "p": "6",
      "bp": "15",
-     "bc": "32",
-     "diff": "-17",
+     "bc": "46",
+     "diff": "-31",
      "forme": [
       "D",
       "D",
       "D",
-      "V",
+      "D",
       "V"
      ]
     },
@@ -3007,7 +3008,7 @@
      ]
     }
    ],
-   "matchs_texte": "14ÈME JOURNÉE\n\nDUPPIGHEIM USL\n05 déc.\n13:00\nMUTTERSHOLTZ AS\nSCHILTIGHEIM SC\n05 déc.\n13:30\nSTRASBOURG JSK"
+   "matchs_texte": "14ÈME JOURNÉE\n\nDUPPIGHEIM USL\n14\n0\nMUTTERSHOLTZ AS\nSCHILTIGHEIM SC\n05 déc.\n13:30\nSTRASBOURG JSK"
   },
   {
    "zone": "Départemental",
@@ -3157,6 +3158,25 @@
     },
     {
      "rang": 3,
+     "equipe": "RC Strasbourg Alsace U13 Féminines",
+     "pts": "16",
+     "j": "8",
+     "g": "5",
+     "n": "1",
+     "p": "2",
+     "bp": "74",
+     "bc": "21",
+     "diff": "53",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "Agiir Florival U13 Féminines",
      "pts": "14",
      "j": "8",
@@ -3175,45 +3195,45 @@
      ]
     },
     {
-     "rang": 4,
-     "equipe": "RC Strasbourg Alsace U13 Féminines",
-     "pts": "13",
-     "j": "7",
-     "g": "4",
-     "n": "1",
-     "p": "2",
-     "bp": "66",
-     "bc": "20",
-     "diff": "46",
-     "forme": [
-      "V",
-      "D",
-      "V",
-      "D",
-      "V"
-     ]
-    },
-    {
      "rang": 5,
      "equipe": "AS Illzach Modenheim U13 Féminines",
      "pts": "9",
-     "j": "7",
+     "j": "8",
      "g": "3",
      "n": "0",
-     "p": "4",
-     "bp": "23",
-     "bc": "27",
-     "diff": "-4",
+     "p": "5",
+     "bp": "24",
+     "bc": "35",
+     "diff": "-11",
      "forme": [
-      "V",
-      "V",
       "D",
+      "V",
+      "V",
       "D",
       "D"
      ]
     },
     {
      "rang": 6,
+     "equipe": "FC Habsheim U13 Féminines",
+     "pts": "9",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "5",
+     "bp": "17",
+     "bc": "28",
+     "diff": "-11",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 7,
      "equipe": "FC 1926 Pfastatt U13 Féminines",
      "pts": "9",
      "j": "8",
@@ -3232,35 +3252,16 @@
      ]
     },
     {
-     "rang": 7,
-     "equipe": "FC Habsheim U13 Féminines",
-     "pts": "6",
-     "j": "7",
-     "g": "2",
-     "n": "0",
-     "p": "5",
-     "bp": "12",
-     "bc": "27",
-     "diff": "-15",
-     "forme": [
-      "V",
-      "D",
-      "D",
-      "D",
-      "V"
-     ]
-    },
-    {
      "rang": 8,
      "equipe": "Ernolsheim-Bruche Football Club U13 Féminines",
      "pts": "4",
-     "j": "7",
+     "j": "8",
      "g": "1",
      "n": "1",
-     "p": "5",
-     "bp": "13",
-     "bc": "46",
-     "diff": "-33",
+     "p": "6",
+     "bp": "14",
+     "bc": "51",
+     "diff": "-37",
      "forme": [
       "D",
       "D",
@@ -3308,7 +3309,7 @@
      ]
     }
    ],
-   "matchs_texte": "9ÈME JOURNÉE\n\nCOLMAR SR FA\n2\n1\nAGIIR FLORIVAL\nERNO FC\n8\n3\nMULH. COTEAUX A.S.\nMOLSHEIM ERNO. ES\nForfait\n0\n0\nVENDENHEIM FC\nHABSHEIM FC\n1\n2\nPFASTATT FC\nAS ILLZACH MODENHEIM\n05 déc.\n12:30\nSTRASBOURG ALSACE RC"
+   "matchs_texte": "9ÈME JOURNÉE\n\nCOLMAR SR FA\n2\n1\nAGIIR FLORIVAL\nERNO FC\n8\n3\nMULH. COTEAUX A.S.\nMOLSHEIM ERNO. ES\nForfait\n0\n0\nVENDENHEIM FC\nHABSHEIM FC\n1\n2\nPFASTATT FC\nAS ILLZACH MODENHEIM\n1\n8\nSTRASBOURG ALSACE RC"
   },
   {
    "zone": "Départemental",
@@ -3375,39 +3376,39 @@
     {
      "rang": 4,
      "equipe": "AS Kilstett U13 Féminines",
-     "pts": "10",
-     "j": "9",
+     "pts": "11",
+     "j": "10",
      "g": "3",
-     "n": "1",
+     "n": "2",
      "p": "5",
-     "bp": "13",
-     "bc": "25",
+     "bp": "14",
+     "bc": "26",
      "diff": "-12",
      "forme": [
-      "D",
-      "D",
-      "D",
       "N",
-      "V"
+      "D",
+      "D",
+      "D",
+      "N"
      ]
     },
     {
      "rang": 5,
      "equipe": "Alliance de la Basse-Zorn U13 Féminines",
-     "pts": "10",
-     "j": "9",
+     "pts": "11",
+     "j": "10",
      "g": "3",
-     "n": "1",
+     "n": "2",
      "p": "5",
-     "bp": "18",
-     "bc": "56",
+     "bp": "19",
+     "bc": "57",
      "diff": "-38",
      "forme": [
-      "D",
-      "D",
-      "D",
       "N",
-      "D"
+      "D",
+      "D",
+      "D",
+      "N"
      ]
     },
     {
@@ -3590,11 +3591,11 @@
      "bc": "25",
      "diff": "19",
      "forme": [
+      "V",
       "D",
       "V",
       "V",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
@@ -3648,8 +3649,8 @@
      "diff": "-58",
      "forme": [
       "D",
-      "N",
       "D",
+      "N",
       "D",
       "D"
      ]
@@ -3981,34 +3982,34 @@
     },
     {
      "rang": 5,
-     "equipe": "SC Sélestat U13 Féminines",
-     "pts": "3",
+     "equipe": "FC Wettolsheim U13 Féminines",
+     "pts": "4",
      "j": "9",
      "g": "1",
      "n": "1",
-     "p": "6",
-     "bp": "8",
+     "p": "7",
+     "bp": "12",
      "bc": "50",
-     "diff": "-42",
+     "diff": "-38",
      "forme": [
+      "V",
       "D",
       "D",
       "D",
-      "N",
       "D"
      ]
     },
     {
      "rang": 6,
-     "equipe": "FC Wettolsheim U13 Féminines",
-     "pts": "1",
-     "j": "8",
-     "g": "0",
+     "equipe": "SC Sélestat U13 Féminines",
+     "pts": "3",
+     "j": "10",
+     "g": "1",
      "n": "1",
      "p": "7",
-     "bp": "7",
-     "bc": "48",
-     "diff": "-41",
+     "bp": "10",
+     "bc": "55",
+     "diff": "-45",
      "forme": [
       "D",
       "D",
@@ -4243,7 +4244,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nENT.EPSUD\nForfait\n0\n0\nALSASUD\nFC ROSENAU 1946\n05 déc.\n13:30\nGR.E.P.A"
+   "matchs_texte": "10ÈME JOURNÉE\n\nENT.EPSUD\nForfait\n0\n0\nALSASUD\nFC ROSENAU 1946\nReporté\nGR.E.P.A"
   }
  ]
 }
