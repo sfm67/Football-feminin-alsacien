@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-04T06:00:38.402345Z",
+ "mis_a_jour": "2026-12-05T14:00:29.747215Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -1501,15 +1501,34 @@
     },
     {
      "rang": 6,
-     "equipe": "U.S.L. Duppigheim Féminines",
-     "pts": "10",
+     "equipe": "AS Schoenau Féminines",
+     "pts": "11",
      "j": "10",
+     "g": "4",
+     "n": "1",
+     "p": "5",
+     "bp": "14",
+     "bc": "26",
+     "diff": "-12",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "U.S.L. Duppigheim Féminines",
+     "pts": "9",
+     "j": "11",
      "g": "3",
      "n": "2",
      "p": "5",
      "bp": "22",
-     "bc": "29",
-     "diff": "-7",
+     "bc": "32",
+     "diff": "-10",
      "forme": [
       "D",
       "V",
@@ -1519,7 +1538,7 @@
      ]
     },
     {
-     "rang": 7,
+     "rang": 8,
      "equipe": "CS Wolxheim Féminines",
      "pts": "8",
      "j": "8",
@@ -1534,25 +1553,6 @@
       "D",
       "V",
       "D",
-      "V"
-     ]
-    },
-    {
-     "rang": 8,
-     "equipe": "AS Schoenau Féminines",
-     "pts": "8",
-     "j": "9",
-     "g": "3",
-     "n": "1",
-     "p": "5",
-     "bp": "11",
-     "bc": "26",
-     "diff": "-15",
-     "forme": [
-      "D",
-      "D",
-      "D",
-      "V",
       "V"
      ]
     },
@@ -2323,14 +2323,14 @@
     {
      "rang": 1,
      "equipe": "Ste Ouvriere Arts S Robertsau U15 Féminines",
-     "pts": "21",
-     "j": "7",
-     "g": "7",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
      "n": "0",
      "p": "0",
-     "bp": "42",
-     "bc": "14",
-     "diff": "28",
+     "bp": "69",
+     "bc": "15",
+     "diff": "54",
      "forme": [
       "V",
       "V",
@@ -2381,19 +2381,19 @@
      "rang": 4,
      "equipe": "AS Hohengoeft U15 Féminines",
      "pts": "6",
-     "j": "7",
+     "j": "8",
      "g": "2",
      "n": "1",
-     "p": "3",
-     "bp": "15",
-     "bc": "21",
-     "diff": "-6",
+     "p": "4",
+     "bp": "16",
+     "bc": "48",
+     "diff": "-32",
      "forme": [
+      "D",
       "D",
       "N",
       "D",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
@@ -2689,19 +2689,19 @@
     {
      "rang": 2,
      "equipe": "US Azzurri Mulhouse",
-     "pts": "17",
-     "j": "8",
-     "g": "5",
+     "pts": "20",
+     "j": "9",
+     "g": "6",
      "n": "2",
      "p": "1",
-     "bp": "18",
-     "bc": "10",
-     "diff": "8",
+     "bp": "23",
+     "bc": "11",
+     "diff": "12",
      "forme": [
       "V",
       "V",
-      "N",
       "V",
+      "N",
       "V"
      ]
     },
@@ -2728,17 +2728,17 @@
      "rang": 4,
      "equipe": "Groupement des Enfants de la Porte d'Alsace U15 Féminines",
      "pts": "12",
-     "j": "8",
+     "j": "9",
      "g": "4",
      "n": "0",
-     "p": "4",
-     "bp": "11",
-     "bc": "12",
-     "diff": "-1",
+     "p": "5",
+     "bp": "12",
+     "bc": "17",
+     "diff": "-5",
      "forme": [
       "D",
       "D",
-      "V",
+      "D",
       "V",
       "V"
      ]
@@ -2782,7 +2782,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nHABSHEIM FC\n0\n0\nTHANN FC\nFC 1926 Pfastatt 2\n1\n3\nUS Pfetterhouse\nUS Azzurri Mulhouse\n05 déc.\n12:00\nGR.E.P.A"
+   "matchs_texte": "10ÈME JOURNÉE\n\nHABSHEIM FC\n0\n0\nTHANN FC\nFC 1926 Pfastatt 2\n1\n3\nUS Pfetterhouse\nUS Azzurri Mulhouse\n5\n1\nGR.E.P.A"
   },
   {
    "zone": "Départemental",
@@ -3243,11 +3243,11 @@
      "bc": "27",
      "diff": "-15",
      "forme": [
-      "D",
-      "D",
-      "D",
       "V",
-      "D"
+      "D",
+      "D",
+      "D",
+      "V"
      ]
     },
     {
@@ -3263,8 +3263,8 @@
      "diff": "-33",
      "forme": [
       "D",
-      "V",
       "D",
+      "V",
       "D",
       "D"
      ]
@@ -4066,14 +4066,14 @@
     {
      "rang": 3,
      "equipe": "AS Blodelsheim U13 Féminines",
-     "pts": "9",
-     "j": "6",
-     "g": "3",
+     "pts": "12",
+     "j": "7",
+     "g": "4",
      "n": "0",
      "p": "3",
-     "bp": "27",
-     "bc": "32",
-     "diff": "-5",
+     "bp": "31",
+     "bc": "34",
+     "diff": "-3",
      "forme": [
       "D",
       "D",
@@ -4086,13 +4086,13 @@
      "rang": 4,
      "equipe": "US Azzurri Mulhouse",
      "pts": "6",
-     "j": "6",
+     "j": "7",
      "g": "2",
      "n": "0",
-     "p": "4",
-     "bp": "26",
-     "bc": "54",
-     "diff": "-28",
+     "p": "5",
+     "bp": "28",
+     "bc": "58",
+     "diff": "-30",
      "forme": [
       "V",
       "D",
