@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-08T16:14:44.809673Z",
+ "mis_a_jour": "2026-12-09T18:42:39.450983Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -385,40 +385,40 @@
     },
     {
      "rang": 3,
-     "equipe": "US Azzurri Mulhouse 3 Féminines",
-     "pts": "11",
-     "j": "7",
-     "g": "4",
-     "n": "0",
-     "p": "2",
-     "bp": "25",
-     "bc": "14",
-     "diff": "11",
-     "forme": [
-      "D",
-      "V",
-      "V",
-      "V",
-      "D"
-     ]
-    },
-    {
-     "rang": 4,
      "equipe": "FC Wettolsheim Féminines",
-     "pts": "10",
-     "j": "5",
-     "g": "3",
+     "pts": "13",
+     "j": "6",
+     "g": "4",
      "n": "1",
      "p": "1",
-     "bp": "28",
+     "bp": "31",
      "bc": "12",
-     "diff": "16",
+     "diff": "19",
      "forme": [
-      "D",
+      "V",
       "N",
       "V",
       "V",
       "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "US Azzurri Mulhouse 3 Féminines",
+     "pts": "10",
+     "j": "8",
+     "g": "4",
+     "n": "0",
+     "p": "3",
+     "bp": "25",
+     "bc": "17",
+     "diff": "8",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "V",
+      "D"
      ]
     },
     {
@@ -787,7 +787,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nLIXHAUSEN FC\nReporté\nPFULGRIESHEIM AS\nHOHENGOEFT\n12 déc.\n18:30\nWOLXHEIM CS"
+   "matchs_texte": "10ÈME JOURNÉE\n\nLIXHAUSEN FC\n12 déc.\n18:00\nPFULGRIESHEIM AS\nHOHENGOEFT\n12 déc.\n18:30\nWOLXHEIM CS"
   },
   {
    "zone": "Départemental",
@@ -1633,7 +1633,7 @@
      ]
     }
    ],
-   "matchs_texte": "11ÈME JOURNÉE\n\nWOLXHEIM CS\nReporté\nGEISPOLSHEIM FC\nCHATENOIS AS\n4\n1\nILLKIRCH GRAFF. FA\nSTRG FCOSK06\n4\n1\nSCHOENAU\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS"
+   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n4\n1\nILLKIRCH GRAFF. FA\nSTRG FCOSK06\n4\n1\nSCHOENAU\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nWOLXHEIM CS\n12 déc.\n18:00\nGEISPOLSHEIM FC"
   },
   {
    "zone": "Départemental",
@@ -2154,7 +2154,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\n12 déc.\n13:30\nRIEDISHEIM F.C.\nSCHLIERBACH A.S.\n12 déc.\n13:30\nENT.EPSUD"
+   "matchs_texte": "10ÈME JOURNÉE\n\nSCHLIERBACH A.S.\n12 déc.\n13:30\nENT.EPSUD\nFC ROSENAU 1946\n12 déc.\n13:30\nRIEDISHEIM F.C."
   },
   {
    "zone": "Départemental",
@@ -2201,6 +2201,25 @@
     },
     {
      "rang": 3,
+     "equipe": "AS Illzach Modenheim U15 Féminines",
+     "pts": "19",
+     "j": "11",
+     "g": "6",
+     "n": "2",
+     "p": "2",
+     "bp": "26",
+     "bc": "22",
+     "diff": "4",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "AS Erstein U15 Féminines",
      "pts": "18",
      "j": "12",
@@ -2219,7 +2238,7 @@
      ]
     },
     {
-     "rang": 4,
+     "rang": 5,
      "equipe": "FC Vendenheim 2 U15 Féminines",
      "pts": "16",
      "j": "11",
@@ -2238,35 +2257,16 @@
      ]
     },
     {
-     "rang": 5,
-     "equipe": "AS Illzach Modenheim U15 Féminines",
-     "pts": "16",
-     "j": "10",
-     "g": "5",
-     "n": "2",
-     "p": "2",
-     "bp": "25",
-     "bc": "22",
-     "diff": "3",
-     "forme": [
-      "V",
-      "V",
-      "D",
-      "N",
-      "D"
-     ]
-    },
-    {
      "rang": 6,
      "equipe": "AS Coteaux Mulhouse U15 Féminines",
      "pts": "10",
-     "j": "10",
+     "j": "11",
      "g": "3",
      "n": "2",
-     "p": "4",
+     "p": "5",
      "bp": "11",
-     "bc": "18",
-     "diff": "-7",
+     "bc": "19",
+     "diff": "-8",
      "forme": [
       "D",
       "D",
@@ -3582,14 +3582,14 @@
     {
      "rang": 3,
      "equipe": "Ste Ouvriere Arts S Robertsau U13 Féminines",
-     "pts": "15",
-     "j": "8",
-     "g": "5",
+     "pts": "18",
+     "j": "9",
+     "g": "6",
      "n": "0",
      "p": "3",
-     "bp": "44",
-     "bc": "25",
-     "diff": "19",
+     "bp": "49",
+     "bc": "27",
+     "diff": "22",
      "forme": [
       "V",
       "D",
@@ -3640,13 +3640,13 @@
      "rang": 6,
      "equipe": "SR Hoenheim U13 Féminines",
      "pts": "1",
-     "j": "9",
+     "j": "10",
      "g": "0",
      "n": "1",
-     "p": "8",
-     "bp": "11",
-     "bc": "69",
-     "diff": "-58",
+     "p": "9",
+     "bp": "13",
+     "bc": "74",
+     "diff": "-61",
      "forme": [
       "D",
       "D",
