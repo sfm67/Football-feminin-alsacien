@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-09T18:42:39.450983Z",
+ "mis_a_jour": "2026-12-10T20:36:20.892447Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -216,7 +216,7 @@
      ]
     }
    ],
-   "matchs_texte": "1ÈRE JOURNÉE\n\nHINTERF. ENT MERTZW.\n5\n1\nMUSSIG AS\nSELESTAT SC\n2\n2\nDUTTL. ENT. HINDIS.\nKOETZINGUE ASL\nReporté\nMUSAU STRASBOURG\nILLHAEUSERN FC\nReporté\nMULHOUSE AZZURRI US\nGRIES FC\n3\n2\nKILSTETT AS"
+   "matchs_texte": "1ÈRE JOURNÉE\n\nHINTERF. ENT MERTZW.\n5\n1\nMUSSIG AS\nSELESTAT SC\n2\n2\nDUTTL. ENT. HINDIS.\nKOETZINGUE ASL\nReporté\nMUSAU STRASBOURG\nGRIES FC\n3\n2\nKILSTETT AS\nILLHAEUSERN FC\nReporté\nMULHOUSE AZZURRI US"
   },
   {
    "zone": "Départemental",
@@ -386,18 +386,18 @@
     {
      "rang": 3,
      "equipe": "FC Wettolsheim Féminines",
-     "pts": "13",
-     "j": "6",
-     "g": "4",
+     "pts": "16",
+     "j": "7",
+     "g": "5",
      "n": "1",
      "p": "1",
-     "bp": "31",
-     "bc": "12",
-     "diff": "19",
+     "bp": "36",
+     "bc": "15",
+     "diff": "21",
      "forme": [
       "V",
-      "N",
       "V",
+      "N",
       "V",
       "V"
      ]
@@ -444,19 +444,19 @@
      "rang": 6,
      "equipe": "AS Guémar Féminines",
      "pts": "7",
-     "j": "9",
+     "j": "10",
      "g": "2",
      "n": "1",
-     "p": "6",
-     "bp": "11",
-     "bc": "37",
-     "diff": "-26",
+     "p": "7",
+     "bp": "14",
+     "bc": "42",
+     "diff": "-28",
      "forme": [
+      "D",
       "N",
       "V",
       "D",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
@@ -479,7 +479,7 @@
      ]
     }
    ],
-   "matchs_texte": "12ÈME JOURNÉE\n\nZELLWILLER SR\n3\n8\nKERTZFELD FC\nURMATT ENT HUG\nReporté\nWETTOLSHEIM F.C.\nWIHR AU VAL E.S.\n3\n1\nMULHOUSE AZZURRI US"
+   "matchs_texte": "14ÈME JOURNÉE\n\nKERTZFELD FC\n13 déc.\n13:30\nMULHOUSE AZZURRI US\nWIHR AU VAL E.S.\n13 déc.\n13:30\nWETTOLSHEIM F.C.\nURMATT ENT HUG\n13 déc.\n14:00\nGUEMAR AS"
   },
   {
    "zone": "Départemental",
@@ -919,20 +919,20 @@
     {
      "rang": 2,
      "equipe": "US Dambach la Ville Féminines",
-     "pts": "12",
-     "j": "7",
-     "g": "4",
+     "pts": "15",
+     "j": "8",
+     "g": "5",
      "n": "0",
      "p": "3",
-     "bp": "31",
+     "bp": "35",
      "bc": "12",
-     "diff": "19",
+     "diff": "23",
      "forme": [
+      "V",
       "D",
       "V",
       "V",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
@@ -958,19 +958,19 @@
      "rang": 4,
      "equipe": "FC Grussenheim",
      "pts": "7",
-     "j": "7",
+     "j": "8",
      "g": "2",
      "n": "1",
-     "p": "4",
+     "p": "5",
      "bp": "13",
-     "bc": "44",
-     "diff": "-31",
+     "bc": "48",
+     "diff": "-35",
      "forme": [
+      "D",
       "D",
       "V",
       "N",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
@@ -1426,17 +1426,17 @@
     {
      "rang": 2,
      "equipe": "AS Erstein Féminines",
-     "pts": "21",
-     "j": "9",
-     "g": "7",
+     "pts": "24",
+     "j": "10",
+     "g": "8",
      "n": "1",
      "p": "1",
-     "bp": "20",
+     "bp": "22",
      "bc": "10",
-     "diff": "10",
+     "diff": "12",
      "forme": [
-      "D",
       "V",
+      "D",
       "V",
       "V",
       "V"
@@ -1560,18 +1560,18 @@
      "rang": 9,
      "equipe": "ES Haslach Urmatt Grendelbruch Féminines",
      "pts": "5",
-     "j": "9",
+     "j": "10",
      "g": "1",
      "n": "3",
-     "p": "5",
+     "p": "6",
      "bp": "5",
-     "bc": "21",
-     "diff": "-16",
+     "bc": "23",
+     "diff": "-18",
      "forme": [
+      "D",
       "V",
       "D",
       "N",
-      "D",
       "D"
      ]
     },
@@ -1958,17 +1958,17 @@
     {
      "rang": 1,
      "equipe": "AS Musau Strasbourg",
-     "pts": "18",
-     "j": "7",
-     "g": "6",
+     "pts": "21",
+     "j": "8",
+     "g": "7",
      "n": "0",
      "p": "1",
-     "bp": "79",
+     "bp": "89",
      "bc": "8",
-     "diff": "71",
+     "diff": "81",
      "forme": [
-      "D",
       "V",
+      "D",
       "V",
       "V",
       "V"
@@ -2016,19 +2016,19 @@
      "rang": 4,
      "equipe": "Groupement Féminin Strasbourg Sud U18 Féminines",
      "pts": "9",
-     "j": "7",
+     "j": "8",
      "g": "3",
      "n": "0",
-     "p": "4",
+     "p": "5",
      "bp": "16",
-     "bc": "29",
-     "diff": "-13",
+     "bc": "39",
+     "diff": "-23",
      "forme": [
       "D",
       "D",
-      "V",
       "D",
-      "V"
+      "V",
+      "D"
      ]
     },
     {
@@ -2051,7 +2051,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nMUNSTER A.S.\n2\n5\nILLKIRCH GRAFF. FA\nAS Musau Strasbourg\n09 déc.\n18:30\nSTRASBOURG SUD GF"
+   "matchs_texte": "10ÈME JOURNÉE\n\nMUNSTER A.S.\n2\n5\nILLKIRCH GRAFF. FA\nAS Musau Strasbourg\n10\n0\nSTRASBOURG SUD GF"
   },
   {
    "zone": "Départemental",
@@ -2202,20 +2202,20 @@
     {
      "rang": 3,
      "equipe": "AS Illzach Modenheim U15 Féminines",
-     "pts": "19",
-     "j": "11",
-     "g": "6",
+     "pts": "22",
+     "j": "12",
+     "g": "7",
      "n": "2",
      "p": "2",
-     "bp": "26",
+     "bp": "28",
      "bc": "22",
-     "diff": "4",
+     "diff": "6",
      "forme": [
       "V",
       "V",
+      "V",
       "D",
-      "N",
-      "D"
+      "N"
      ]
     },
     {
@@ -2298,13 +2298,13 @@
      "rang": 8,
      "equipe": "Stadium Racing Colmar U15 Féminines",
      "pts": "-1",
-     "j": "10",
+     "j": "11",
      "g": "0",
      "n": "0",
-     "p": "9",
+     "p": "10",
      "bp": "7",
-     "bc": "40",
-     "diff": "-33",
+     "bc": "42",
+     "diff": "-35",
      "forme": [
       "D",
       "D",
@@ -4048,20 +4048,20 @@
     {
      "rang": 2,
      "equipe": "Agiir Florival 2 U13 Féminines",
-     "pts": "12",
-     "j": "7",
-     "g": "4",
+     "pts": "15",
+     "j": "8",
+     "g": "5",
      "n": "0",
      "p": "3",
-     "bp": "47",
-     "bc": "26",
-     "diff": "21",
+     "bp": "61",
+     "bc": "27",
+     "diff": "34",
      "forme": [
+      "V",
       "D",
       "V",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -4087,19 +4087,19 @@
      "rang": 4,
      "equipe": "US Azzurri Mulhouse",
      "pts": "6",
-     "j": "7",
+     "j": "8",
      "g": "2",
      "n": "0",
-     "p": "5",
-     "bp": "28",
-     "bc": "58",
-     "diff": "-30",
+     "p": "6",
+     "bp": "29",
+     "bc": "72",
+     "diff": "-43",
      "forme": [
+      "D",
       "D",
       "V",
       "D",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
