@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-11T21:43:16.701888Z",
+ "mis_a_jour": "2026-12-12T20:26:30.994859Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -216,7 +216,7 @@
      ]
     }
    ],
-   "matchs_texte": "1ÈRE JOURNÉE\n\nHINTERF. ENT MERTZW.\n5\n1\nMUSSIG AS\nSELESTAT SC\n2\n2\nDUTTL. ENT. HINDIS.\nKOETZINGUE ASL\nReporté\nMUSAU STRASBOURG\nGRIES FC\n3\n2\nKILSTETT AS\nILLHAEUSERN FC\nReporté\nMULHOUSE AZZURRI US"
+   "matchs_texte": "1ÈRE JOURNÉE\n\nHINTERF. ENT MERTZW.\n5\n1\nMUSSIG AS\nSELESTAT SC\n2\n2\nDUTTL. ENT. HINDIS.\nKOETZINGUE ASL\nReporté\nMUSAU STRASBOURG\nILLHAEUSERN FC\nReporté\nMULHOUSE AZZURRI US\nGRIES FC\n3\n2\nKILSTETT AS"
   },
   {
    "zone": "Départemental",
@@ -479,7 +479,7 @@
      ]
     }
    ],
-   "matchs_texte": "14ÈME JOURNÉE\n\nKERTZFELD FC\n13 déc.\n13:30\nMULHOUSE AZZURRI US\nWIHR AU VAL E.S.\n13 déc.\n13:30\nWETTOLSHEIM F.C.\nURMATT ENT HUG\n13 déc.\n14:00\nGUEMAR AS"
+   "matchs_texte": "14ÈME JOURNÉE\n\nWIHR AU VAL E.S.\n13 déc.\n13:30\nWETTOLSHEIM F.C.\nKERTZFELD FC\n13 déc.\n13:30\nMULHOUSE AZZURRI US\nURMATT ENT HUG\n13 déc.\n14:00\nGUEMAR AS"
   },
   {
    "zone": "Départemental",
@@ -1588,7 +1588,7 @@
      "diff": "-30",
      "forme": [
       "D",
-      "D",
+      "N",
       "D",
       "D",
       "V"
@@ -1606,7 +1606,7 @@
      "bc": "0",
      "diff": "0",
      "forme": [
-      "V",
+      "N",
       "N",
       "N",
       "N",
@@ -1633,7 +1633,7 @@
      ]
     }
    ],
-   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n4\n1\nILLKIRCH GRAFF. FA\nSTRG FCOSK06\n4\n1\nSCHOENAU\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nWOLXHEIM CS\n12 déc.\n18:00\nGEISPOLSHEIM FC"
+   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n0\n0\nILLKIRCH GRAFF. FA\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nSTRG FCOSK06\n4\n1\nSCHOENAU\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nWOLXHEIM CS\nReporté\nGEISPOLSHEIM FC"
   },
   {
    "zone": "Départemental",
@@ -1831,21 +1831,21 @@
      ]
     }
    ],
-   "matchs_texte": "1ÈRE JOURNÉE\n\nENT.FCPRZ\n0\n4\nFC Saint-Louis Neuweg\nPFETTERHOUSE U.S.\nReporté\nVALLEE THUR U.S.\nMUESPACH ENT. AMO\n2\n5\nHIRTZ GF CENTRE HTRH\nHABSHEIM FC\nForfait\n3\n0\nWIDENSOLEN S.R.\nBENNWIHR F.C\n5\n0\nHEIMSBRUNN A.S."
+   "matchs_texte": "1ÈRE JOURNÉE\n\nENT.FCPRZ\n0\n4\nFC Saint-Louis Neuweg\nMUESPACH ENT. AMO\n2\n5\nHIRTZ GF CENTRE HTRH\nPFETTERHOUSE U.S.\nReporté\nVALLEE THUR U.S.\nHABSHEIM FC\nForfait\n3\n0\nWIDENSOLEN S.R.\nBENNWIHR F.C\n5\n0\nHEIMSBRUNN A.S."
   },
   {
    "zone": "Départemental",
    "nom": "Coupe d'Alsace Féminines à 11 - Unique - 1",
    "url": "https://scorenco.com/football/competitions/coupe-dalsace-feminines-a-11-unique-1-r88b",
    "classement": [],
-   "matchs_texte": "2ÈME JOURNÉE\n\nDUPPIGHEIM USL\n2\n2\n\nTAB : 4 - 5\n\nHABSHEIM FC\nST ETIENNE SELTZ FC\n1\n6\nESPOIR 24\nMUSSIG AS\n3\n4\nMUESPACH ENT. AMO\nMUSAU STRASBOURG\n2\n1\nHUNSPACH AS\nGRIES FC\n1\n0\nWOLXHEIM CS\nURMATT ENT HUG\nForfait\n0\n3\nERNO FC\nSELESTAT SC\n1\n5\nKOETZINGUE ASL\nHAGUENAU FCSR\n2\n1\nSTRG FCOSK06\nGEISPOLSHEIM FC\n2\n1\nHOLTZHEIM AS\nDUTTL. ENT. HINDIS.\n21 févr.\n14:00\nHEIMSBRUNN A.S.\nFC Saint-Louis Neuweg\n21 févr.\n14:00\nMULHOUSE AZZURRI US"
+   "matchs_texte": "2ÈME JOURNÉE\n\nDUPPIGHEIM USL\n2\n2\n\nTAB : 4 - 5\n\nHABSHEIM FC\nST ETIENNE SELTZ FC\n1\n6\nESPOIR 24\nMUSSIG AS\n3\n4\nMUESPACH ENT. AMO\nMUSAU STRASBOURG\n2\n1\nHUNSPACH AS\nGRIES FC\n1\n0\nWOLXHEIM CS\nURMATT ENT HUG\nForfait\n0\n3\nERNO FC\nSELESTAT SC\n1\n5\nKOETZINGUE ASL\nHAGUENAU FCSR\n2\n1\nSTRG FCOSK06\nGEISPOLSHEIM FC\n2\n1\nHOLTZHEIM AS\nFC Saint-Louis Neuweg\n21 févr.\n14:00\nMULHOUSE AZZURRI US\nDUTTL. ENT. HINDIS.\n21 févr.\n14:00\nHEIMSBRUNN A.S."
   },
   {
    "zone": "Départemental",
    "nom": "Coupe d'Alsace Féminines à 8 - Unique - 1",
    "url": "https://scorenco.com/football/competitions/coupe-dalsace-feminines-a-8-unique-1-r88h",
    "classement": [],
-   "matchs_texte": "2ÈME JOURNÉE\n\nHOHENGOEFT\n0\n11\nOBERHOFFEN FC\nMUSAU STRASBOURG\n0\n7\nOBENHEIM AS\nWIHR AU VAL E.S.\nForfait\n3\n0\nBUHL FC\nOFFWILLER AS\n1\n2\nAS Mertzwiller\nMUESPACH ENT. AMO\nForfait\n0\n3\nMERTZEN A.S.\nINGERSHEIM F.C.\n2\n5\nGUEMAR AS\nBISCHHEIM SOLEIL FC\nForfait\n3\n0\nDAMBACH/VILLE US\nSCHWEIGHOUSE FC\n10\n0\nNIEDERBRONN US\nAS Strasbourg 2\n11\n0\nBARR FC"
+   "matchs_texte": "2ÈME JOURNÉE\n\nHOHENGOEFT\n0\n11\nOBERHOFFEN FC\nMUSAU STRASBOURG\n0\n7\nOBENHEIM AS\nOFFWILLER AS\n1\n2\nAS Mertzwiller\nWIHR AU VAL E.S.\nForfait\n3\n0\nBUHL FC\nINGERSHEIM F.C.\n2\n5\nGUEMAR AS\nMUESPACH ENT. AMO\nForfait\n0\n3\nMERTZEN A.S.\nBISCHHEIM SOLEIL FC\nForfait\n3\n0\nDAMBACH/VILLE US\nSCHWEIGHOUSE FC\n10\n0\nNIEDERBRONN US\nAS Strasbourg 2\n11\n0\nBARR FC"
   },
   {
    "zone": "Départemental",
@@ -2154,7 +2154,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nSCHLIERBACH A.S.\n12 déc.\n13:30\nENT.EPSUD\nFC ROSENAU 1946\n12 déc.\n13:30\nRIEDISHEIM F.C."
+   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\nReporté\nRIEDISHEIM F.C.\nSCHLIERBACH A.S.\nReporté\nENT.EPSUD"
   },
   {
    "zone": "Départemental",
@@ -2173,7 +2173,7 @@
      "bc": "2",
      "diff": "39",
      "forme": [
-      "V",
+      "N",
       "V",
       "V",
       "V",
@@ -2195,8 +2195,8 @@
       "V",
       "V",
       "V",
-      "N",
-      "V"
+      "V",
+      "N"
      ]
     },
     {
@@ -2211,11 +2211,11 @@
      "bc": "22",
      "diff": "6",
      "forme": [
+      "N",
       "V",
       "V",
       "V",
-      "D",
-      "N"
+      "D"
      ]
     },
     {
@@ -2250,10 +2250,10 @@
      "diff": "1",
      "forme": [
       "D",
-      "V",
       "D",
       "V",
-      "D"
+      "D",
+      "V"
      ]
     },
     {
@@ -2690,20 +2690,20 @@
     {
      "rang": 2,
      "equipe": "US Azzurri Mulhouse",
-     "pts": "20",
-     "j": "9",
+     "pts": "21",
+     "j": "10",
      "g": "6",
-     "n": "2",
+     "n": "3",
      "p": "1",
-     "bp": "23",
-     "bc": "11",
+     "bp": "24",
+     "bc": "12",
      "diff": "12",
      "forme": [
-      "V",
-      "V",
-      "V",
       "N",
-      "V"
+      "V",
+      "V",
+      "V",
+      "N"
      ]
     },
     {
@@ -2747,19 +2747,19 @@
     {
      "rang": 5,
      "equipe": "FC 1926 Pfastatt 2",
-     "pts": "8",
-     "j": "9",
+     "pts": "9",
+     "j": "10",
      "g": "2",
-     "n": "2",
+     "n": "3",
      "p": "5",
-     "bp": "12",
-     "bc": "14",
+     "bp": "13",
+     "bc": "15",
      "diff": "-2",
      "forme": [
+      "N",
       "D",
       "D",
       "N",
-      "D",
       "D"
      ]
     },
@@ -2905,7 +2905,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nOHLUNGEN AS\n1\n0\nBRUMATH SS\nHAGUENAU FCSR\n1\n3\nUnion Sportive de Trois-Maisons\nSARREBOURG FC\n12\n0\nKOMETRIB SJ"
+   "matchs_texte": "10ÈME JOURNÉE\n\nSARREBOURG FC\n12\n0\nKOMETRIB SJ\nOHLUNGEN AS\n1\n0\nBRUMATH SS\nHAGUENAU FCSR\n1\n3\nUnion Sportive de Trois-Maisons"
   },
   {
    "zone": "Départemental",
@@ -3775,7 +3775,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nA.Pop. Joie et Sante Strasbourg\n3\n3\nDUPPIGHEIM USL\nSTRG FCOSK06\nForfait\n0\n0\nBREUSCHWICKERSHEIM\nSTRG RED STAR\nForfait\n0\n0\nBRUCHE ACKERLAND"
+   "matchs_texte": "10ÈME JOURNÉE\n\nA.Pop. Joie et Sante Strasbourg\n3\n3\nDUPPIGHEIM USL\nSTRG RED STAR\nForfait\n0\n0\nBRUCHE ACKERLAND\nSTRG FCOSK06\nForfait\n0\n0\nBREUSCHWICKERSHEIM"
   },
   {
    "zone": "Départemental",
