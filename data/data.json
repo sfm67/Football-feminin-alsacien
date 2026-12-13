@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T07:16:59.903908Z",
+ "mis_a_jour": "2026-12-13T19:44:20.103798Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -348,20 +348,20 @@
     {
      "rang": 1,
      "equipe": "FC Kertzfeld Féminines",
-     "pts": "24",
-     "j": "10",
+     "pts": "25",
+     "j": "11",
      "g": "8",
-     "n": "0",
+     "n": "1",
      "p": "2",
-     "bp": "58",
-     "bc": "13",
+     "bp": "61",
+     "bc": "16",
      "diff": "45",
      "forme": [
+      "N",
       "V",
       "V",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -405,20 +405,20 @@
     {
      "rang": 4,
      "equipe": "US Azzurri Mulhouse 3 Féminines",
-     "pts": "10",
-     "j": "8",
+     "pts": "11",
+     "j": "9",
      "g": "4",
-     "n": "0",
+     "n": "1",
      "p": "3",
-     "bp": "25",
-     "bc": "17",
+     "bp": "28",
+     "bc": "20",
      "diff": "8",
      "forme": [
+      "N",
       "D",
       "V",
       "D",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -479,7 +479,7 @@
      ]
     }
    ],
-   "matchs_texte": "14ÈME JOURNÉE\n\nWIHR AU VAL E.S.\n13 déc.\n13:30\nWETTOLSHEIM F.C.\nKERTZFELD FC\n13 déc.\n13:30\nMULHOUSE AZZURRI US\nURMATT ENT HUG\n13 déc.\n14:00\nGUEMAR AS"
+   "matchs_texte": "14ÈME JOURNÉE\n\nWIHR AU VAL E.S.\n13 déc.\n13:30\nWETTOLSHEIM F.C.\nKERTZFELD FC\n3\n3\nMULHOUSE AZZURRI US\nURMATT ENT HUG\nReporté\nGUEMAR AS"
   },
   {
    "zone": "Départemental",
@@ -2164,13 +2164,13 @@
     {
      "rang": 1,
      "equipe": "FC 1926 Pfastatt U15 Féminines",
-     "pts": "30",
-     "j": "10",
+     "pts": "31",
+     "j": "11",
      "g": "10",
-     "n": "0",
+     "n": "1",
      "p": "0",
-     "bp": "41",
-     "bc": "2",
+     "bp": "42",
+     "bc": "3",
      "diff": "39",
      "forme": [
       "N",
@@ -2183,14 +2183,14 @@
     {
      "rang": 2,
      "equipe": "AS Strasbourg U15 Féminines",
-     "pts": "25",
-     "j": "11",
-     "g": "8",
+     "pts": "28",
+     "j": "12",
+     "g": "9",
      "n": "1",
      "p": "2",
-     "bp": "44",
-     "bc": "18",
-     "diff": "26",
+     "bp": "48",
+     "bc": "20",
+     "diff": "28",
      "forme": [
       "V",
       "V",
@@ -2202,13 +2202,13 @@
     {
      "rang": 3,
      "equipe": "AS Illzach Modenheim U15 Féminines",
-     "pts": "22",
-     "j": "12",
+     "pts": "23",
+     "j": "13",
      "g": "7",
-     "n": "2",
+     "n": "3",
      "p": "2",
-     "bp": "28",
-     "bc": "22",
+     "bp": "29",
+     "bc": "23",
      "diff": "6",
      "forme": [
       "N",
@@ -2241,13 +2241,13 @@
      "rang": 5,
      "equipe": "FC Vendenheim 2 U15 Féminines",
      "pts": "16",
-     "j": "11",
+     "j": "12",
      "g": "5",
      "n": "1",
-     "p": "5",
-     "bp": "23",
-     "bc": "22",
-     "diff": "1",
+     "p": "6",
+     "bp": "25",
+     "bc": "26",
+     "diff": "-1",
      "forme": [
       "D",
       "D",
@@ -2278,17 +2278,17 @@
     {
      "rang": 7,
      "equipe": "Ernolsheim-Bruche Football Club U15 Féminines",
-     "pts": "7",
-     "j": "12",
+     "pts": "8",
+     "j": "13",
      "g": "2",
-     "n": "1",
+     "n": "2",
      "p": "9",
-     "bp": "13",
-     "bc": "42",
+     "bp": "14",
+     "bc": "43",
      "diff": "-29",
      "forme": [
       "N",
-      "D",
+      "N",
       "D",
       "D",
       "D"
@@ -2297,16 +2297,16 @@
     {
      "rang": 8,
      "equipe": "Stadium Racing Colmar U15 Féminines",
-     "pts": "-1",
-     "j": "11",
+     "pts": "0",
+     "j": "12",
      "g": "0",
-     "n": "0",
+     "n": "1",
      "p": "10",
-     "bp": "7",
-     "bc": "42",
+     "bp": "8",
+     "bc": "43",
      "diff": "-35",
      "forme": [
-      "D",
+      "N",
       "D",
       "D",
       "D",
@@ -2973,19 +2973,19 @@
      "rang": 4,
      "equipe": "A.Pop. Joie et Sante Strasbourg U15 Féminines",
      "pts": "5",
-     "j": "9",
+     "j": "10",
      "g": "1",
      "n": "2",
-     "p": "6",
-     "bp": "12",
-     "bc": "19",
-     "diff": "-7",
+     "p": "7",
+     "bp": "13",
+     "bc": "21",
+     "diff": "-8",
      "forme": [
+      "D",
       "N",
       "D",
       "V",
-      "N",
-      "D"
+      "N"
      ]
     },
     {
@@ -3564,38 +3564,38 @@
      "rang": 2,
      "equipe": "AS Strasbourg U13 Féminines",
      "pts": "22",
-     "j": "9",
+     "j": "10",
      "g": "7",
      "n": "1",
-     "p": "1",
-     "bp": "50",
-     "bc": "12",
-     "diff": "38",
+     "p": "2",
+     "bp": "52",
+     "bc": "16",
+     "diff": "36",
      "forme": [
+      "D",
       "V",
       "V",
       "N",
-      "V",
       "V"
      ]
     },
     {
      "rang": 3,
      "equipe": "Ste Ouvriere Arts S Robertsau U13 Féminines",
-     "pts": "18",
-     "j": "9",
-     "g": "6",
+     "pts": "21",
+     "j": "10",
+     "g": "7",
      "n": "0",
      "p": "3",
-     "bp": "49",
-     "bc": "27",
-     "diff": "22",
+     "bp": "53",
+     "bc": "29",
+     "diff": "24",
      "forme": [
+      "V",
       "V",
       "D",
       "V",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
