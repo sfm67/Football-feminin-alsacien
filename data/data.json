@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T20:26:30.994859Z",
+ "mis_a_jour": "2026-12-13T07:16:59.903908Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -938,20 +938,20 @@
     {
      "rang": 3,
      "equipe": "CS Liepvre Féminines",
-     "pts": "10",
-     "j": "7",
-     "g": "3",
+     "pts": "13",
+     "j": "8",
+     "g": "4",
      "n": "1",
      "p": "3",
-     "bp": "36",
+     "bp": "52",
      "bc": "25",
-     "diff": "11",
+     "diff": "27",
      "forme": [
+      "V",
       "D",
       "D",
       "N",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -977,13 +977,13 @@
      "rang": 5,
      "equipe": "RC 1922 Kintzheim 2 Féminines",
      "pts": "0",
-     "j": "7",
+     "j": "8",
      "g": "0",
      "n": "0",
-     "p": "7",
+     "p": "8",
      "bp": "11",
-     "bc": "53",
-     "diff": "-42",
+     "bc": "69",
+     "diff": "-58",
      "forme": [
       "D",
       "D",
@@ -993,7 +993,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nHILSENHEIM FC\n4\n1\nDAMBACH/VILLE US\nENT. RC KINTZH SELES\n12 déc.\n18:30\nLIEPVRE C.S."
+   "matchs_texte": "10ÈME JOURNÉE\n\nHILSENHEIM FC\n4\n1\nDAMBACH/VILLE US\nENT. RC KINTZH SELES\n0\n16\nLIEPVRE C.S."
   },
   {
    "zone": "Départemental",
