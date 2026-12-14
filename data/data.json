@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-14T07:20:59.231757Z",
+ "mis_a_jour": "2026-12-14T21:59:17.909358Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -84,21 +84,21 @@
     },
     {
      "rang": 5,
-     "equipe": "SC Sélestat Féminines",
-     "pts": "13",
-     "j": "8",
-     "g": "4",
-     "n": "1",
-     "p": "3",
-     "bp": "19",
+     "equipe": "A.L.F.C. Duttlenheim Féminines",
+     "pts": "11",
+     "j": "9",
+     "g": "3",
+     "n": "2",
+     "p": "4",
+     "bp": "18",
      "bc": "14",
-     "diff": "5",
+     "diff": "4",
      "forme": [
+      "V",
       "N",
       "D",
       "D",
-      "D",
-      "V"
+      "D"
      ]
     },
     {
@@ -122,6 +122,25 @@
     },
     {
      "rang": 7,
+     "equipe": "SC Sélestat Féminines",
+     "pts": "10",
+     "j": "8",
+     "g": "4",
+     "n": "1",
+     "p": "3",
+     "bp": "19",
+     "bc": "14",
+     "diff": "5",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 8,
      "equipe": "FC Gries Féminines",
      "pts": "9",
      "j": "8",
@@ -137,25 +156,6 @@
       "V",
       "D",
       "D"
-     ]
-    },
-    {
-     "rang": 8,
-     "equipe": "A.L.F.C. Duttlenheim Féminines",
-     "pts": "8",
-     "j": "8",
-     "g": "2",
-     "n": "2",
-     "p": "4",
-     "bp": "15",
-     "bc": "14",
-     "diff": "1",
-     "forme": [
-      "N",
-      "D",
-      "D",
-      "D",
-      "V"
      ]
     },
     {
@@ -179,25 +179,6 @@
     },
     {
      "rang": 10,
-     "equipe": "AS Kilstett 2 Féminines",
-     "pts": "2",
-     "j": "8",
-     "g": "0",
-     "n": "2",
-     "p": "6",
-     "bp": "3",
-     "bc": "27",
-     "diff": "-24",
-     "forme": [
-      "D",
-      "N",
-      "D",
-      "N",
-      "D"
-     ]
-    },
-    {
-     "rang": 11,
      "equipe": "AS Mussig Féminines",
      "pts": "0",
      "j": "8",
@@ -213,6 +194,25 @@
       "D",
       "D",
       "D"
+     ]
+    },
+    {
+     "rang": 11,
+     "equipe": "AS Kilstett 2 Féminines",
+     "pts": "-1",
+     "j": "9",
+     "g": "0",
+     "n": "2",
+     "p": "7",
+     "bp": "3",
+     "bc": "30",
+     "diff": "-27",
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "N"
      ]
     }
    ],
@@ -348,13 +348,13 @@
     {
      "rang": 1,
      "equipe": "FC Kertzfeld Féminines",
-     "pts": "25",
-     "j": "11",
+     "pts": "24",
+     "j": "10",
      "g": "8",
-     "n": "1",
+     "n": "0",
      "p": "2",
-     "bp": "61",
-     "bc": "16",
+     "bp": "58",
+     "bc": "13",
      "diff": "45",
      "forme": [
       "N",
@@ -367,51 +367,51 @@
     {
      "rang": 2,
      "equipe": "ES Wihr Au Val Féminines",
-     "pts": "21",
-     "j": "10",
-     "g": "6",
+     "pts": "24",
+     "j": "11",
+     "g": "7",
      "n": "3",
      "p": "1",
-     "bp": "26",
-     "bc": "13",
-     "diff": "13",
+     "bp": "28",
+     "bc": "14",
+     "diff": "14",
      "forme": [
       "V",
-      "N",
-      "N",
       "V",
-      "D"
+      "N",
+      "N",
+      "V"
      ]
     },
     {
      "rang": 3,
      "equipe": "FC Wettolsheim Féminines",
      "pts": "16",
-     "j": "7",
+     "j": "8",
      "g": "5",
      "n": "1",
-     "p": "1",
-     "bp": "36",
-     "bc": "15",
-     "diff": "21",
+     "p": "2",
+     "bp": "37",
+     "bc": "17",
+     "diff": "20",
      "forme": [
+      "D",
       "V",
       "V",
       "N",
-      "V",
       "V"
      ]
     },
     {
      "rang": 4,
      "equipe": "US Azzurri Mulhouse 3 Féminines",
-     "pts": "11",
-     "j": "9",
+     "pts": "10",
+     "j": "8",
      "g": "4",
-     "n": "1",
+     "n": "0",
      "p": "3",
-     "bp": "28",
-     "bc": "20",
+     "bp": "25",
+     "bc": "17",
      "diff": "8",
      "forme": [
       "N",
@@ -479,7 +479,7 @@
      ]
     }
    ],
-   "matchs_texte": "14ÈME JOURNÉE\n\nWIHR AU VAL E.S.\n13 déc.\n13:30\nWETTOLSHEIM F.C.\nKERTZFELD FC\n3\n3\nMULHOUSE AZZURRI US\nURMATT ENT HUG\nReporté\nGUEMAR AS"
+   "matchs_texte": "14ÈME JOURNÉE\n\nWIHR AU VAL E.S.\n2\n1\nWETTOLSHEIM F.C.\nKERTZFELD FC\n3\n3\nMULHOUSE AZZURRI US\nURMATT ENT HUG\nReporté\nGUEMAR AS"
   },
   {
    "zone": "Départemental",
@@ -1444,6 +1444,25 @@
     },
     {
      "rang": 3,
+     "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
+     "pts": "18",
+     "j": "10",
+     "g": "6",
+     "n": "1",
+     "p": "3",
+     "bp": "26",
+     "bc": "22",
+     "diff": "4",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "FC Geispolsheim 01 Féminines",
      "pts": "16",
      "j": "9",
@@ -1462,41 +1481,22 @@
      ]
     },
     {
-     "rang": 4,
+     "rang": 5,
      "equipe": "AS Holtzheim Féminines",
      "pts": "16",
-     "j": "9",
+     "j": "10",
      "g": "5",
      "n": "2",
-     "p": "2",
-     "bp": "17",
-     "bc": "22",
-     "diff": "-5",
+     "p": "3",
+     "bp": "18",
+     "bc": "28",
+     "diff": "-10",
      "forme": [
       "D",
       "V",
       "V",
       "N",
       "D"
-     ]
-    },
-    {
-     "rang": 5,
-     "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
-     "pts": "15",
-     "j": "9",
-     "g": "5",
-     "n": "1",
-     "p": "3",
-     "bp": "20",
-     "bc": "21",
-     "diff": "-1",
-     "forme": [
-      "V",
-      "V",
-      "V",
-      "D",
-      "V"
      ]
     },
     {
