@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T19:44:20.103798Z",
+ "mis_a_jour": "2026-12-14T07:20:59.231757Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -733,17 +733,17 @@
      "rang": 3,
      "equipe": "AS Hohengoeft Féminines",
      "pts": "10",
-     "j": "7",
+     "j": "8",
      "g": "3",
      "n": "1",
-     "p": "3",
-     "bp": "14",
-     "bc": "22",
-     "diff": "-8",
+     "p": "4",
+     "bp": "16",
+     "bc": "25",
+     "diff": "-9",
      "forme": [
+      "D",
       "V",
       "N",
-      "D",
       "D",
       "D"
      ]
@@ -770,24 +770,24 @@
     {
      "rang": 5,
      "equipe": "CS Wolxheim 2 Féminines",
-     "pts": "1",
-     "j": "7",
-     "g": "1",
+     "pts": "4",
+     "j": "8",
+     "g": "2",
      "n": "0",
      "p": "4",
-     "bp": "11",
-     "bc": "27",
-     "diff": "-16",
+     "bp": "14",
+     "bc": "29",
+     "diff": "-15",
      "forme": [
-      "D",
       "V",
       "D",
+      "V",
       "D",
       "D"
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nLIXHAUSEN FC\n12 déc.\n18:00\nPFULGRIESHEIM AS\nHOHENGOEFT\n12 déc.\n18:30\nWOLXHEIM CS"
+   "matchs_texte": "10ÈME JOURNÉE\n\nLIXHAUSEN FC\n12 déc.\n18:00\nPFULGRIESHEIM AS\nHOHENGOEFT\n2\n3\nWOLXHEIM CS"
   },
   {
    "zone": "Départemental",
@@ -1473,10 +1473,10 @@
      "bc": "22",
      "diff": "-5",
      "forme": [
+      "D",
       "V",
       "V",
       "N",
-      "D",
       "D"
      ]
     },
@@ -1494,9 +1494,9 @@
      "forme": [
       "V",
       "V",
-      "D",
       "V",
-      "N"
+      "D",
+      "V"
      ]
     },
     {
