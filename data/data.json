@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-16T00:56:04.501116Z",
+ "mis_a_jour": "2026-12-16T15:48:53.407116Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -1144,14 +1144,14 @@
     {
      "rang": 3,
      "equipe": "FC Staffelfelden",
-     "pts": "8",
-     "j": "7",
-     "g": "3",
+     "pts": "11",
+     "j": "8",
+     "g": "4",
      "n": "0",
      "p": "4",
-     "bp": "22",
-     "bc": "20",
-     "diff": "2",
+     "bp": "25",
+     "bc": "22",
+     "diff": "3",
      "forme": [
       "V",
       "N",
@@ -1164,13 +1164,13 @@
      "rang": 4,
      "equipe": "Thann FC 2017 Féminines",
      "pts": "1",
-     "j": "7",
+     "j": "8",
      "g": "1",
      "n": "0",
-     "p": "5",
-     "bp": "9",
-     "bc": "28",
-     "diff": "-19",
+     "p": "6",
+     "bp": "11",
+     "bc": "31",
+     "diff": "-20",
      "forme": [
       "D",
       "D",
@@ -1214,9 +1214,9 @@
      "g": "8",
      "n": "0",
      "p": "1",
-     "bp": "42",
+     "bp": "41",
      "bc": "1",
-     "diff": "41",
+     "diff": "40",
      "forme": [
       "V",
       "V",
@@ -1285,14 +1285,14 @@
     {
      "rang": 5,
      "equipe": "FC Truchtersheim Féminines",
-     "pts": "13",
+     "pts": "12",
      "j": "9",
      "g": "4",
      "n": "1",
      "p": "4",
      "bp": "23",
-     "bc": "19",
-     "diff": "4",
+     "bc": "18",
+     "diff": "5",
      "forme": [
       "N",
       "V",
@@ -1444,6 +1444,25 @@
     },
     {
      "rang": 3,
+     "equipe": "AS Holtzheim Féminines",
+     "pts": "19",
+     "j": "11",
+     "g": "6",
+     "n": "2",
+     "p": "3",
+     "bp": "21",
+     "bc": "28",
+     "diff": "-7",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
      "pts": "18",
      "j": "10",
@@ -1462,7 +1481,7 @@
      ]
     },
     {
-     "rang": 4,
+     "rang": 5,
      "equipe": "FC Geispolsheim 01 Féminines",
      "pts": "16",
      "j": "9",
@@ -1477,25 +1496,6 @@
       "N",
       "V",
       "V",
-      "D"
-     ]
-    },
-    {
-     "rang": 5,
-     "equipe": "AS Holtzheim Féminines",
-     "pts": "16",
-     "j": "10",
-     "g": "5",
-     "n": "2",
-     "p": "3",
-     "bp": "18",
-     "bc": "28",
-     "diff": "-10",
-     "forme": [
-      "D",
-      "V",
-      "V",
-      "N",
       "D"
      ]
     },
@@ -1616,14 +1616,14 @@
     {
      "rang": 12,
      "equipe": "FC Dangolsheim Féminines",
-     "pts": "0",
-     "j": "8",
+     "pts": "-1",
+     "j": "9",
      "g": "0",
      "n": "1",
      "p": "7",
      "bp": "4",
-     "bc": "50",
-     "diff": "-46",
+     "bc": "53",
+     "diff": "-49",
      "forme": [
       "D",
       "D",
@@ -4076,7 +4076,7 @@
      "bc": "29",
      "diff": "18",
      "forme": [
-      "V",
+      "D",
       "D",
       "V",
       "V",
@@ -4095,7 +4095,7 @@
      "bc": "58",
      "diff": "-29",
      "forme": [
-      "D",
+      "V",
       "D",
       "V",
       "D",
