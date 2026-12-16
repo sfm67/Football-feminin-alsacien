@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-14T21:59:17.909358Z",
+ "mis_a_jour": "2026-12-16T00:56:04.501116Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -787,7 +787,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nLIXHAUSEN FC\n12 déc.\n18:00\nPFULGRIESHEIM AS\nHOHENGOEFT\n2\n3\nWOLXHEIM CS"
+   "matchs_texte": "10ÈME JOURNÉE\n\nHOHENGOEFT\n2\n3\nWOLXHEIM CS\nLIXHAUSEN FC\n19 déc.\n18:00\nPFULGRIESHEIM AS"
   },
   {
    "zone": "Départemental",
@@ -1633,7 +1633,7 @@
      ]
     }
    ],
-   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n0\n0\nILLKIRCH GRAFF. FA\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nSTRG FCOSK06\n4\n1\nSCHOENAU\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nWOLXHEIM CS\nReporté\nGEISPOLSHEIM FC"
+   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n0\n0\nILLKIRCH GRAFF. FA\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nSTRG FCOSK06\n4\n1\nSCHOENAU\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nGEISPOLSHEIM FC\n16 déc.\n18:45\nWOLXHEIM CS"
   },
   {
    "zone": "Départemental",
@@ -4047,25 +4047,6 @@
     },
     {
      "rang": 2,
-     "equipe": "Agiir Florival 2 U13 Féminines",
-     "pts": "15",
-     "j": "8",
-     "g": "5",
-     "n": "0",
-     "p": "3",
-     "bp": "61",
-     "bc": "27",
-     "diff": "34",
-     "forme": [
-      "V",
-      "D",
-      "V",
-      "V",
-      "V"
-     ]
-    },
-    {
-     "rang": 3,
      "equipe": "AS Blodelsheim U13 Féminines",
      "pts": "12",
      "j": "7",
@@ -4084,6 +4065,25 @@
      ]
     },
     {
+     "rang": 3,
+     "equipe": "Agiir Florival 2 U13 Féminines",
+     "pts": "11",
+     "j": "8",
+     "g": "4",
+     "n": "0",
+     "p": "4",
+     "bp": "47",
+     "bc": "29",
+     "diff": "18",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
      "rang": 4,
      "equipe": "US Azzurri Mulhouse",
      "pts": "6",
@@ -4092,8 +4092,8 @@
      "n": "0",
      "p": "6",
      "bp": "29",
-     "bc": "72",
-     "diff": "-43",
+     "bc": "58",
+     "diff": "-29",
      "forme": [
       "D",
       "D",
