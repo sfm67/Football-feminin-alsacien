@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-16T15:48:53.407116Z",
+ "mis_a_jour": "2026-12-17T11:27:58.447352Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -386,14 +386,14 @@
     {
      "rang": 3,
      "equipe": "FC Wettolsheim Féminines",
-     "pts": "16",
-     "j": "8",
-     "g": "5",
+     "pts": "19",
+     "j": "9",
+     "g": "6",
      "n": "1",
      "p": "2",
-     "bp": "37",
+     "bp": "40",
      "bc": "17",
-     "diff": "20",
+     "diff": "23",
      "forme": [
       "D",
       "V",
@@ -462,14 +462,14 @@
     {
      "rang": 7,
      "equipe": "ES Haslach Urmatt Grendelbruch 2 Féminines",
-     "pts": "3",
-     "j": "9",
+     "pts": "2",
+     "j": "10",
      "g": "1",
      "n": "1",
      "p": "6",
      "bp": "10",
-     "bc": "43",
-     "diff": "-33",
+     "bc": "46",
+     "diff": "-36",
      "forme": [
       "D",
       "D",
@@ -527,39 +527,39 @@
     {
      "rang": 3,
      "equipe": "US Gumbrechtshoffen Féminines",
-     "pts": "8",
-     "j": "7",
-     "g": "3",
+     "pts": "11",
+     "j": "8",
+     "g": "4",
      "n": "0",
      "p": "3",
-     "bp": "11",
-     "bc": "20",
-     "diff": "-9",
+     "bp": "14",
+     "bc": "21",
+     "diff": "-7",
      "forme": [
       "V",
-      "D",
       "V",
       "D",
-      "V"
+      "V",
+      "D"
      ]
     },
     {
      "rang": 4,
      "equipe": "US Niederbronn les Bains Féminines",
      "pts": "2",
-     "j": "6",
+     "j": "7",
      "g": "1",
      "n": "0",
-     "p": "4",
-     "bp": "5",
-     "bc": "38",
-     "diff": "-33",
+     "p": "5",
+     "bp": "6",
+     "bc": "41",
+     "diff": "-35",
      "forme": [
       "D",
       "D",
       "D",
       "D",
-      "V"
+      "D"
      ]
     },
     {
@@ -1444,6 +1444,25 @@
     },
     {
      "rang": 3,
+     "equipe": "FC Geispolsheim 01 Féminines",
+     "pts": "19",
+     "j": "10",
+     "g": "6",
+     "n": "2",
+     "p": "2",
+     "bp": "18",
+     "bc": "8",
+     "diff": "10",
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "AS Holtzheim Féminines",
      "pts": "19",
      "j": "11",
@@ -1462,7 +1481,7 @@
      ]
     },
     {
-     "rang": 4,
+     "rang": 5,
      "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
      "pts": "18",
      "j": "10",
@@ -1481,41 +1500,22 @@
      ]
     },
     {
-     "rang": 5,
-     "equipe": "FC Geispolsheim 01 Féminines",
-     "pts": "16",
-     "j": "9",
-     "g": "5",
-     "n": "2",
-     "p": "2",
-     "bp": "16",
-     "bc": "7",
-     "diff": "9",
-     "forme": [
-      "D",
-      "N",
-      "V",
-      "V",
-      "D"
-     ]
-    },
-    {
      "rang": 6,
      "equipe": "CS Wolxheim Féminines",
      "pts": "11",
-     "j": "9",
+     "j": "10",
      "g": "4",
      "n": "0",
-     "p": "4",
-     "bp": "17",
-     "bc": "15",
-     "diff": "2",
+     "p": "5",
+     "bp": "18",
+     "bc": "17",
+     "diff": "1",
      "forme": [
+      "D",
       "V",
       "D",
       "D",
-      "V",
-      "D"
+      "V"
      ]
     },
     {
@@ -1633,7 +1633,7 @@
      ]
     }
    ],
-   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n0\n0\nILLKIRCH GRAFF. FA\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nSTRG FCOSK06\n4\n1\nSCHOENAU\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nGEISPOLSHEIM FC\n16 déc.\n18:45\nWOLXHEIM CS"
+   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n0\n0\nILLKIRCH GRAFF. FA\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nSTRG FCOSK06\n4\n1\nSCHOENAU\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nGEISPOLSHEIM FC\n2\n1\nWOLXHEIM CS"
   },
   {
    "zone": "Départemental",
@@ -3906,6 +3906,25 @@
    "classement": [
     {
      "rang": 1,
+     "equipe": "FC Artolsheim U13 Féminines",
+     "pts": "27",
+     "j": "10",
+     "g": "9",
+     "n": "0",
+     "p": "1",
+     "bp": "72",
+     "bc": "15",
+     "diff": "57",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
      "equipe": "Stadium Racing Colmar 2 U13 Féminines",
      "pts": "25",
      "j": "10",
@@ -3919,25 +3938,6 @@
       "V",
       "V",
       "D",
-      "V",
-      "V"
-     ]
-    },
-    {
-     "rang": 2,
-     "equipe": "FC Artolsheim U13 Féminines",
-     "pts": "24",
-     "j": "9",
-     "g": "8",
-     "n": "0",
-     "p": "1",
-     "bp": "67",
-     "bc": "14",
-     "diff": "53",
-     "forme": [
-      "V",
-      "V",
-      "V",
       "V",
       "V"
      ]
@@ -3984,16 +3984,16 @@
      "rang": 5,
      "equipe": "FC Wettolsheim U13 Féminines",
      "pts": "4",
-     "j": "9",
+     "j": "10",
      "g": "1",
      "n": "1",
-     "p": "7",
-     "bp": "12",
-     "bc": "50",
-     "diff": "-38",
+     "p": "8",
+     "bp": "13",
+     "bc": "55",
+     "diff": "-42",
      "forme": [
-      "V",
       "D",
+      "V",
       "D",
       "D",
       "D"
