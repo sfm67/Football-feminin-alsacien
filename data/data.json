@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-18T10:56:58.869876Z",
+ "mis_a_jour": "2026-12-19T10:28:31.892353Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -348,14 +348,14 @@
     {
      "rang": 1,
      "equipe": "FC Kertzfeld Féminines",
-     "pts": "24",
-     "j": "10",
-     "g": "8",
+     "pts": "27",
+     "j": "11",
+     "g": "9",
      "n": "0",
      "p": "2",
-     "bp": "58",
+     "bp": "61",
      "bc": "13",
-     "diff": "45",
+     "diff": "48",
      "forme": [
       "N",
       "V",
@@ -405,14 +405,14 @@
     {
      "rang": 4,
      "equipe": "US Azzurri Mulhouse 3 Féminines",
-     "pts": "10",
-     "j": "8",
+     "pts": "9",
+     "j": "9",
      "g": "4",
      "n": "0",
-     "p": "3",
+     "p": "4",
      "bp": "25",
-     "bc": "17",
-     "diff": "8",
+     "bc": "20",
+     "diff": "5",
      "forme": [
       "N",
       "D",
@@ -1444,6 +1444,25 @@
     },
     {
      "rang": 3,
+     "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
+     "pts": "21",
+     "j": "11",
+     "g": "7",
+     "n": "1",
+     "p": "3",
+     "bp": "29",
+     "bc": "22",
+     "diff": "7",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
      "equipe": "FC Geispolsheim 01 Féminines",
      "pts": "19",
      "j": "10",
@@ -1462,7 +1481,7 @@
      ]
     },
     {
-     "rang": 4,
+     "rang": 5,
      "equipe": "AS Holtzheim Féminines",
      "pts": "19",
      "j": "11",
@@ -1478,25 +1497,6 @@
       "V",
       "N",
       "D"
-     ]
-    },
-    {
-     "rang": 5,
-     "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
-     "pts": "18",
-     "j": "10",
-     "g": "6",
-     "n": "1",
-     "p": "3",
-     "bp": "26",
-     "bc": "22",
-     "diff": "4",
-     "forme": [
-      "V",
-      "V",
-      "V",
-      "D",
-      "V"
      ]
     },
     {
@@ -1616,14 +1616,14 @@
     {
      "rang": 12,
      "equipe": "FC Dangolsheim Féminines",
-     "pts": "-1",
-     "j": "9",
+     "pts": "-2",
+     "j": "10",
      "g": "0",
      "n": "1",
      "p": "7",
      "bp": "4",
-     "bc": "53",
-     "diff": "-49",
+     "bc": "56",
+     "diff": "-52",
      "forme": [
       "D",
       "D",
