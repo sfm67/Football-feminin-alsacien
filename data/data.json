@@ -1,4 +1,4250 @@
 {
- "mis_a_jour": "2026-12-20T21:00:28.085395Z",
- "competitions": []
+ "mis_a_jour": "2026-12-21T12:36:51.478605Z",
+ "competitions": [
+  {
+   "zone": "Départemental",
+   "nom": "Fém District 1 Alsace - Unique - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-district-1-alsace-unique-phase-1-qqmk",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "A.S.L. Koetzingue Féminines",
+     "pts": "21",
+     "j": "8",
+     "g": "7",
+     "n": "0",
+     "p": "1",
+     "bp": "56",
+     "bc": "5",
+     "diff": "51",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC Illhaeusern Féminines",
+     "pts": "21",
+     "j": "7",
+     "g": "7",
+     "n": "0",
+     "p": "0",
+     "bp": "28",
+     "bc": "9",
+     "diff": "19",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "US Azzurri Mulhouse 2 Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "35",
+     "bc": "13",
+     "diff": "22",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "A Copains Hinterfeld Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "30",
+     "bc": "12",
+     "diff": "18",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "A.L.F.C. Duttlenheim Féminines",
+     "pts": "11",
+     "j": "9",
+     "g": "3",
+     "n": "2",
+     "p": "4",
+     "bp": "18",
+     "bc": "14",
+     "diff": "4",
+     "forme": [
+      "V",
+      "N",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "AS Musau Strasbourg 2 Féminines",
+     "pts": "11",
+     "j": "8",
+     "g": "3",
+     "n": "2",
+     "p": "3",
+     "bp": "7",
+     "bc": "15",
+     "diff": "-8",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "SC Sélestat Féminines",
+     "pts": "10",
+     "j": "8",
+     "g": "4",
+     "n": "1",
+     "p": "3",
+     "bp": "19",
+     "bc": "14",
+     "diff": "5",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 8,
+     "equipe": "FC Gries Féminines",
+     "pts": "9",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "5",
+     "bp": "12",
+     "bc": "22",
+     "diff": "-10",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 9,
+     "equipe": "FR Haguenau 2 Féminines",
+     "pts": "5",
+     "j": "9",
+     "g": "1",
+     "n": "3",
+     "p": "4",
+     "bp": "8",
+     "bc": "40",
+     "diff": "-32",
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 10,
+     "equipe": "AS Mussig Féminines",
+     "pts": "0",
+     "j": "8",
+     "g": "0",
+     "n": "0",
+     "p": "8",
+     "bp": "7",
+     "bc": "49",
+     "diff": "-42",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 11,
+     "equipe": "AS Kilstett 2 Féminines",
+     "pts": "-1",
+     "j": "9",
+     "g": "0",
+     "n": "2",
+     "p": "7",
+     "bp": "3",
+     "bc": "30",
+     "diff": "-27",
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "N"
+     ]
+    }
+   ],
+   "matchs_texte": "1ÈRE JOURNÉE\n\nHINTERF. ENT MERTZW.\n5\n1\nMUSSIG AS\nSELESTAT SC\n2\n2\nDUTTL. ENT. HINDIS.\nKOETZINGUE ASL\nReporté\nMUSAU STRASBOURG\nILLHAEUSERN FC\nReporté\nMULHOUSE AZZURRI US\nGRIES FC\n3\n2\nKILSTETT AS"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 1 Alsace - POULE A - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-1-alsace-poule-a-phase-1-qqn3",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FA Illkirch Graffenstaden 3 Féminines",
+     "pts": "28",
+     "j": "10",
+     "g": "9",
+     "n": "1",
+     "p": "0",
+     "bp": "56",
+     "bc": "4",
+     "diff": "52",
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "AS Strasbourg 2",
+     "pts": "20",
+     "j": "10",
+     "g": "6",
+     "n": "2",
+     "p": "2",
+     "bp": "40",
+     "bc": "19",
+     "diff": "21",
+     "forme": [
+      "N",
+      "N",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Oberhoffen Féminines",
+     "pts": "17",
+     "j": "10",
+     "g": "6",
+     "n": "0",
+     "p": "3",
+     "bp": "33",
+     "bc": "25",
+     "diff": "8",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Musau Strasbourg 3 Féminines",
+     "pts": "9",
+     "j": "10",
+     "g": "3",
+     "n": "0",
+     "p": "7",
+     "bp": "10",
+     "bc": "35",
+     "diff": "-25",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "AS Offwiller Féminines",
+     "pts": "6",
+     "j": "9",
+     "g": "2",
+     "n": "1",
+     "p": "5",
+     "bp": "15",
+     "bc": "34",
+     "diff": "-19",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "US Oberschaeffolsheim Féminines",
+     "pts": "3",
+     "j": "9",
+     "g": "1",
+     "n": "0",
+     "p": "8",
+     "bp": "11",
+     "bc": "48",
+     "diff": "-37",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nOFFWILLER AS\n1\n6\nOBERHOFFEN FC\nOBERSCHAEFFOLSHEIM\n2\n1\nMUSAU STRASBOURG\nAS Strasbourg 2\n1\n1\nILLKIRCH GRAFF. FA"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 1 Alsace - POULE B - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-1-alsace-poule-b-phase-1-qqo1",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Kertzfeld Féminines",
+     "pts": "27",
+     "j": "11",
+     "g": "9",
+     "n": "0",
+     "p": "2",
+     "bp": "61",
+     "bc": "13",
+     "diff": "48",
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "ES Wihr Au Val Féminines",
+     "pts": "24",
+     "j": "11",
+     "g": "7",
+     "n": "3",
+     "p": "1",
+     "bp": "28",
+     "bc": "14",
+     "diff": "14",
+     "forme": [
+      "V",
+      "V",
+      "N",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Wettolsheim Féminines",
+     "pts": "19",
+     "j": "9",
+     "g": "6",
+     "n": "1",
+     "p": "2",
+     "bp": "40",
+     "bc": "17",
+     "diff": "23",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "US Azzurri Mulhouse 3 Féminines",
+     "pts": "9",
+     "j": "9",
+     "g": "4",
+     "n": "0",
+     "p": "4",
+     "bp": "25",
+     "bc": "20",
+     "diff": "5",
+     "forme": [
+      "N",
+      "D",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "S Reunis Zellwiller Féminines",
+     "pts": "8",
+     "j": "10",
+     "g": "2",
+     "n": "2",
+     "p": "6",
+     "bp": "20",
+     "bc": "46",
+     "diff": "-26",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "AS Guémar Féminines",
+     "pts": "7",
+     "j": "10",
+     "g": "2",
+     "n": "1",
+     "p": "7",
+     "bp": "14",
+     "bc": "42",
+     "diff": "-28",
+     "forme": [
+      "D",
+      "N",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "ES Haslach Urmatt Grendelbruch 2 Féminines",
+     "pts": "2",
+     "j": "10",
+     "g": "1",
+     "n": "1",
+     "p": "6",
+     "bp": "10",
+     "bc": "46",
+     "diff": "-36",
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "14ÈME JOURNÉE\n\nWIHR AU VAL E.S.\n2\n1\nWETTOLSHEIM F.C.\nKERTZFELD FC\n3\n3\nMULHOUSE AZZURRI US\nURMATT ENT HUG\nReporté\nGUEMAR AS"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 2 Alsace - POULE A - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-a-phase-1-qqtz",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Mertzwiller",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "59",
+     "bc": "5",
+     "diff": "54",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "ES Morsbronn les Bains Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "40",
+     "bc": "10",
+     "diff": "30",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "US Gumbrechtshoffen Féminines",
+     "pts": "11",
+     "j": "8",
+     "g": "4",
+     "n": "0",
+     "p": "3",
+     "bp": "14",
+     "bc": "21",
+     "diff": "-7",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "US Niederbronn les Bains Féminines",
+     "pts": "2",
+     "j": "7",
+     "g": "1",
+     "n": "0",
+     "p": "5",
+     "bp": "6",
+     "bc": "41",
+     "diff": "-35",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "US Reipertswiller Féminines",
+     "pts": "0",
+     "j": "7",
+     "g": "0",
+     "n": "0",
+     "p": "7",
+     "bp": "4",
+     "bc": "46",
+     "diff": "-42",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nAS Mertzwiller\n5\n2\nMORSBRONN ES\nGUMBRECHTSHOFFEN US\n4\n0\nREIPERTSWILLER US"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 2 Alsace - POULE B - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-b-phase-1-qqtt",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Soleil Bischheim Féminines",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "64",
+     "bc": "2",
+     "diff": "62",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC Schweighouse sur Moder 1920 Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "21",
+     "bc": "15",
+     "diff": "6",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "AS Reichstett Féminines",
+     "pts": "6",
+     "j": "7",
+     "g": "2",
+     "n": "0",
+     "p": "5",
+     "bp": "9",
+     "bc": "23",
+     "diff": "-14",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Gries 2 Féminines",
+     "pts": "0",
+     "j": "7",
+     "g": "0",
+     "n": "0",
+     "p": "7",
+     "bp": "6",
+     "bc": "40",
+     "diff": "-34",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "SC Roppenheim Féminines",
+     "pts": "5",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "1",
+     "bp": "13",
+     "bc": "33",
+     "diff": "-20",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nREICHSTETT AS\nForfait\n3\n0\nROPPENHEIM SC\nSCHWEIGHOUSE FC\n4\n0\nGRIES FC"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 2 Alsace - POULE C - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-c-phase-1-qqtx",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Union Sportive Egalitaire Féminines",
+     "pts": "17",
+     "j": "8",
+     "g": "5",
+     "n": "2",
+     "p": "1",
+     "bp": "39",
+     "bc": "13",
+     "diff": "26",
+     "forme": [
+      "D",
+      "N",
+      "N",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "AS Pfulgriesheim Féminines",
+     "pts": "13",
+     "j": "7",
+     "g": "4",
+     "n": "1",
+     "p": "2",
+     "bp": "14",
+     "bc": "14",
+     "diff": "0",
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "AS Hohengoeft Féminines",
+     "pts": "10",
+     "j": "8",
+     "g": "3",
+     "n": "1",
+     "p": "4",
+     "bp": "16",
+     "bc": "25",
+     "diff": "-9",
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Lixhausen Féminines",
+     "pts": "8",
+     "j": "7",
+     "g": "2",
+     "n": "2",
+     "p": "3",
+     "bp": "8",
+     "bc": "10",
+     "diff": "-2",
+     "forme": [
+      "N",
+      "N",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "CS Wolxheim 2 Féminines",
+     "pts": "4",
+     "j": "8",
+     "g": "2",
+     "n": "0",
+     "p": "4",
+     "bp": "14",
+     "bc": "29",
+     "diff": "-15",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nHOHENGOEFT\n2\n3\nWOLXHEIM CS\nLIXHAUSEN FC\nReporté\nPFULGRIESHEIM AS"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 2 Alsace - POULE D - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-d-phase-1-qqu0",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Obenheim Féminines",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "45",
+     "bc": "5",
+     "diff": "40",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC Barr Féminines",
+     "pts": "16",
+     "j": "8",
+     "g": "5",
+     "n": "1",
+     "p": "2",
+     "bp": "16",
+     "bc": "15",
+     "diff": "1",
+     "forme": [
+      "V",
+      "V",
+      "N",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Boofzheim Féminines",
+     "pts": "10",
+     "j": "8",
+     "g": "3",
+     "n": "1",
+     "p": "4",
+     "bp": "15",
+     "bc": "30",
+     "diff": "-15",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Bischoffsheim Féminines",
+     "pts": "3",
+     "j": "7",
+     "g": "1",
+     "n": "0",
+     "p": "6",
+     "bp": "5",
+     "bc": "21",
+     "diff": "-16",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "Association Sportive Ottrott Féminines",
+     "pts": "2",
+     "j": "7",
+     "g": "0",
+     "n": "2",
+     "p": "5",
+     "bp": "13",
+     "bc": "23",
+     "diff": "-10",
+     "forme": [
+      "N",
+      "D",
+      "N",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nBOOFZH ENT. FCEBH\n3\n3\nOTTROTT AS\nBISCHOFFSHEIM AS\n1\n5\nOBENHEIM AS"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 2 Alsace - POULE E - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-e-phase-1-qqty",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Hilsenheim Féminines",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "56",
+     "bc": "13",
+     "diff": "43",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "US Dambach la Ville Féminines",
+     "pts": "15",
+     "j": "8",
+     "g": "5",
+     "n": "0",
+     "p": "3",
+     "bp": "35",
+     "bc": "12",
+     "diff": "23",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "CS Liepvre Féminines",
+     "pts": "13",
+     "j": "8",
+     "g": "4",
+     "n": "1",
+     "p": "3",
+     "bp": "52",
+     "bc": "25",
+     "diff": "27",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Grussenheim",
+     "pts": "7",
+     "j": "8",
+     "g": "2",
+     "n": "1",
+     "p": "5",
+     "bp": "13",
+     "bc": "48",
+     "diff": "-35",
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "RC 1922 Kintzheim 2 Féminines",
+     "pts": "0",
+     "j": "8",
+     "g": "0",
+     "n": "0",
+     "p": "8",
+     "bp": "11",
+     "bc": "69",
+     "diff": "-58",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nHILSENHEIM FC\n4\n1\nDAMBACH/VILLE US\nENT. RC KINTZH SELES\n0\n16\nLIEPVRE C.S."
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 2 Alsace - POULE F - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-f-phase-1-qqu2",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Turckheim Féminines",
+     "pts": "17",
+     "j": "7",
+     "g": "5",
+     "n": "2",
+     "p": "0",
+     "bp": "21",
+     "bc": "12",
+     "diff": "9",
+     "forme": [
+      "V",
+      "V",
+      "N",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC Ingersheim Féminines",
+     "pts": "15",
+     "j": "7",
+     "g": "4",
+     "n": "3",
+     "p": "0",
+     "bp": "30",
+     "bc": "7",
+     "diff": "23",
+     "forme": [
+      "D",
+      "N",
+      "N",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "US Gunsbach 1946 Féminines",
+     "pts": "6",
+     "j": "7",
+     "g": "1",
+     "n": "3",
+     "p": "3",
+     "bp": "7",
+     "bc": "13",
+     "diff": "-6",
+     "forme": [
+      "N",
+      "D",
+      "N",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Buhl Féminines",
+     "pts": "3",
+     "j": "7",
+     "g": "1",
+     "n": "1",
+     "p": "4",
+     "bp": "15",
+     "bc": "24",
+     "diff": "-9",
+     "forme": [
+      "N",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "AS Herrlisheim Féminines",
+     "pts": "3",
+     "j": "6",
+     "g": "0",
+     "n": "3",
+     "p": "3",
+     "bp": "6",
+     "bc": "23",
+     "diff": "-17",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "N",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nBUHL FC\nReporté\nHERRL.ENT. ELSBOURG\nGUNSBACH U.S.\n0\n0\nINGERSHEIM F.C."
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém à 8 District 2 Alsace - POULE G - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-a-8-district-2-alsace-poule-g-phase-1-qqu1",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Mertzen Féminines",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "32",
+     "bc": "5",
+     "diff": "27",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC 1926 Pfastatt 2 Féminines",
+     "pts": "14",
+     "j": "8",
+     "g": "5",
+     "n": "0",
+     "p": "3",
+     "bp": "23",
+     "bc": "12",
+     "diff": "11",
+     "forme": [
+      "V",
+      "N",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Staffelfelden",
+     "pts": "11",
+     "j": "8",
+     "g": "4",
+     "n": "0",
+     "p": "4",
+     "bp": "25",
+     "bc": "22",
+     "diff": "3",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "Thann FC 2017 Féminines",
+     "pts": "1",
+     "j": "8",
+     "g": "1",
+     "n": "0",
+     "p": "6",
+     "bp": "11",
+     "bc": "31",
+     "diff": "-20",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Muespach 2 Féminines",
+     "pts": "1",
+     "j": "8",
+     "g": "1",
+     "n": "0",
+     "p": "5",
+     "bp": "8",
+     "bc": "35",
+     "diff": "-27",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nTHANN FC\n2\n3\nFC Staffelfelden\nPFASTATT FC\n6\n0\nMUESPACH ENT. AMO"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém District 2 Alsace - POULE A - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-district-2-alsace-poule-a-phase-1-qqmy",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Strasbourg Féminines",
+     "pts": "24",
+     "j": "9",
+     "g": "8",
+     "n": "0",
+     "p": "1",
+     "bp": "41",
+     "bc": "1",
+     "diff": "40",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Espoir 24 2 Féminines",
+     "pts": "23",
+     "j": "9",
+     "g": "7",
+     "n": "2",
+     "p": "0",
+     "bp": "22",
+     "bc": "5",
+     "diff": "17",
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Oberhausbergen Féminines",
+     "pts": "21",
+     "j": "9",
+     "g": "7",
+     "n": "0",
+     "p": "2",
+     "bp": "32",
+     "bc": "8",
+     "diff": "24",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "F Reuni Schoenenbourg-Memmelshoffen Féminines",
+     "pts": "15",
+     "j": "9",
+     "g": "5",
+     "n": "0",
+     "p": "4",
+     "bp": "24",
+     "bc": "34",
+     "diff": "-10",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Truchtersheim Féminines",
+     "pts": "12",
+     "j": "9",
+     "g": "4",
+     "n": "1",
+     "p": "4",
+     "bp": "23",
+     "bc": "18",
+     "diff": "5",
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FC Dossenheim S/Zinsel Féminines",
+     "pts": "11",
+     "j": "9",
+     "g": "3",
+     "n": "2",
+     "p": "4",
+     "bp": "11",
+     "bc": "13",
+     "diff": "-2",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "AS Hunspach Féminines",
+     "pts": "10",
+     "j": "9",
+     "g": "3",
+     "n": "2",
+     "p": "3",
+     "bp": "21",
+     "bc": "23",
+     "diff": "-2",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 8,
+     "equipe": "FC Seltz Féminines",
+     "pts": "6",
+     "j": "9",
+     "g": "2",
+     "n": "0",
+     "p": "7",
+     "bp": "13",
+     "bc": "31",
+     "diff": "-18",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 9,
+     "equipe": "FC Wingersheim Féminines",
+     "pts": "3",
+     "j": "9",
+     "g": "1",
+     "n": "1",
+     "p": "6",
+     "bp": "13",
+     "bc": "28",
+     "diff": "-15",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 10,
+     "equipe": "AS Espagnols Schiltigheim Féminines",
+     "pts": "2",
+     "j": "9",
+     "g": "1",
+     "n": "0",
+     "p": "8",
+     "bp": "8",
+     "bc": "47",
+     "diff": "-39",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "1ÈRE JOURNÉE\n\nSCHOEN/MEMMEL FR\n5\n2\nSCHILTIGH ESP\nST ETIENNE SELTZ FC\n0\n5\nSTRASBOURG AS\nTRUCHTERSHEIM FC\n1\n1\nESPOIR 24\nOBERHAUSBERGEN FC\nForfait\n3\n0\nHUNSPACH AS\nDOSSENHEIM ENT IMBSH\n0\n2\nWINGERSHEIM FC"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém District 2 Alsace - POULE B - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-district-2-alsace-poule-b-phase-1-qqmz",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Ernolsheim-Bruche Football Club Féminines",
+     "pts": "27",
+     "j": "10",
+     "g": "9",
+     "n": "1",
+     "p": "0",
+     "bp": "100",
+     "bc": "1",
+     "diff": "99",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "AS Erstein Féminines",
+     "pts": "24",
+     "j": "10",
+     "g": "8",
+     "n": "1",
+     "p": "1",
+     "bp": "22",
+     "bc": "10",
+     "diff": "12",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FCO Strasbourg Koenigshoffen 1906 Féminines",
+     "pts": "21",
+     "j": "11",
+     "g": "7",
+     "n": "1",
+     "p": "3",
+     "bp": "29",
+     "bc": "22",
+     "diff": "7",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Geispolsheim 01 Féminines",
+     "pts": "19",
+     "j": "10",
+     "g": "6",
+     "n": "2",
+     "p": "2",
+     "bp": "18",
+     "bc": "8",
+     "diff": "10",
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "AS Holtzheim Féminines",
+     "pts": "19",
+     "j": "11",
+     "g": "6",
+     "n": "2",
+     "p": "3",
+     "bp": "21",
+     "bc": "28",
+     "diff": "-7",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "CS Wolxheim Féminines",
+     "pts": "11",
+     "j": "10",
+     "g": "4",
+     "n": "0",
+     "p": "5",
+     "bp": "18",
+     "bc": "17",
+     "diff": "1",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "AS Schoenau Féminines",
+     "pts": "11",
+     "j": "10",
+     "g": "4",
+     "n": "1",
+     "p": "5",
+     "bp": "14",
+     "bc": "26",
+     "diff": "-12",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 8,
+     "equipe": "U.S.L. Duppigheim Féminines",
+     "pts": "9",
+     "j": "11",
+     "g": "3",
+     "n": "2",
+     "p": "5",
+     "bp": "22",
+     "bc": "32",
+     "diff": "-10",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 9,
+     "equipe": "ES Haslach Urmatt Grendelbruch Féminines",
+     "pts": "5",
+     "j": "10",
+     "g": "1",
+     "n": "3",
+     "p": "6",
+     "bp": "5",
+     "bc": "23",
+     "diff": "-18",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 10,
+     "equipe": "FA Illkirch Graffenstaden 2 Féminines",
+     "pts": "4",
+     "j": "11",
+     "g": "1",
+     "n": "2",
+     "p": "8",
+     "bp": "5",
+     "bc": "35",
+     "diff": "-30",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 11,
+     "equipe": "AS Chatenois Féminines",
+     "pts": "0",
+     "j": "10",
+     "g": "0",
+     "n": "10",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
+     "forme": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "N"
+     ]
+    },
+    {
+     "rang": 12,
+     "equipe": "FC Dangolsheim Féminines",
+     "pts": "-2",
+     "j": "10",
+     "g": "0",
+     "n": "1",
+     "p": "7",
+     "bp": "4",
+     "bc": "56",
+     "diff": "-52",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "11ÈME JOURNÉE\n\nCHATENOIS AS\n0\n0\nILLKIRCH GRAFF. FA\nERSTEIN AS\n0\n8\nERNO FC\nURMATT ENT HUG\n3\n2\nDANGOLSHEIM FC\nSTRG FCOSK06\n4\n1\nSCHOENAU\nDUPPIGHEIM USL\n2\n3\nHOLTZHEIM AS\nGEISPOLSHEIM FC\n2\n1\nWOLXHEIM CS"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém District 2 Alsace - POULE C - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-district-2-alsace-poule-c-phase-1-qqn0",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Saint-Louis Neuweg",
+     "pts": "24",
+     "j": "9",
+     "g": "8",
+     "n": "0",
+     "p": "1",
+     "bp": "44",
+     "bc": "15",
+     "diff": "29",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC Bennwihr Féminines",
+     "pts": "22",
+     "j": "8",
+     "g": "7",
+     "n": "1",
+     "p": "0",
+     "bp": "33",
+     "bc": "5",
+     "diff": "28",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "AS Heimsbrunn Féminines",
+     "pts": "19",
+     "j": "8",
+     "g": "6",
+     "n": "1",
+     "p": "1",
+     "bp": "26",
+     "bc": "8",
+     "diff": "18",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Muespach Féminines",
+     "pts": "16",
+     "j": "9",
+     "g": "5",
+     "n": "1",
+     "p": "3",
+     "bp": "33",
+     "bc": "22",
+     "diff": "11",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "AS Blodelsheim 2 Féminines",
+     "pts": "14",
+     "j": "9",
+     "g": "5",
+     "n": "0",
+     "p": "3",
+     "bp": "33",
+     "bc": "15",
+     "diff": "18",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FC Habsheim Féminines",
+     "pts": "13",
+     "j": "9",
+     "g": "4",
+     "n": "1",
+     "p": "4",
+     "bp": "21",
+     "bc": "24",
+     "diff": "-3",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "US Pfetterhouse Féminines",
+     "pts": "9",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "5",
+     "bp": "18",
+     "bc": "23",
+     "diff": "-5",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 8,
+     "equipe": "Football Club Pays Rhénan Féminines",
+     "pts": "4",
+     "j": "9",
+     "g": "1",
+     "n": "1",
+     "p": "7",
+     "bp": "10",
+     "bc": "36",
+     "diff": "-26",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 9,
+     "equipe": "SR Widensolen Féminines",
+     "pts": "1",
+     "j": "9",
+     "g": "1",
+     "n": "1",
+     "p": "4",
+     "bp": "4",
+     "bc": "31",
+     "diff": "-27",
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 10,
+     "equipe": "US Vallee de la Thur Féminines",
+     "pts": "-1",
+     "j": "8",
+     "g": "0",
+     "n": "0",
+     "p": "7",
+     "bp": "2",
+     "bc": "45",
+     "diff": "-43",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "1ÈRE JOURNÉE\n\nENT.FCPRZ\n0\n4\nFC Saint-Louis Neuweg\nMUESPACH ENT. AMO\n2\n5\nHIRTZ GF CENTRE HTRH\nPFETTERHOUSE U.S.\nReporté\nVALLEE THUR U.S.\nHABSHEIM FC\nForfait\n3\n0\nWIDENSOLEN S.R.\nBENNWIHR F.C\n5\n0\nHEIMSBRUNN A.S."
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Coupe d'Alsace Féminines à 11 - Unique - 1",
+   "url": "https://scorenco.com/football/competitions/coupe-dalsace-feminines-a-11-unique-1-r88b",
+   "classement": [],
+   "matchs_texte": "2ÈME JOURNÉE\n\nDUPPIGHEIM USL\n2\n2\n\nTAB : 4 - 5\n\nHABSHEIM FC\nST ETIENNE SELTZ FC\n1\n6\nESPOIR 24\nMUSSIG AS\n3\n4\nMUESPACH ENT. AMO\nMUSAU STRASBOURG\n2\n1\nHUNSPACH AS\nGRIES FC\n1\n0\nWOLXHEIM CS\nURMATT ENT HUG\nForfait\n0\n3\nERNO FC\nSELESTAT SC\n1\n5\nKOETZINGUE ASL\nHAGUENAU FCSR\n2\n1\nSTRG FCOSK06\nGEISPOLSHEIM FC\n2\n1\nHOLTZHEIM AS\nFC Saint-Louis Neuweg\n21 févr.\n14:00\nMULHOUSE AZZURRI US\nDUTTL. ENT. HINDIS.\n21 févr.\n14:00\nHEIMSBRUNN A.S."
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Coupe d'Alsace Féminines à 8 - Unique - 1",
+   "url": "https://scorenco.com/football/competitions/coupe-dalsace-feminines-a-8-unique-1-r88h",
+   "classement": [],
+   "matchs_texte": "2ÈME JOURNÉE\n\nHOHENGOEFT\n0\n11\nOBERHOFFEN FC\nMUSAU STRASBOURG\n0\n7\nOBENHEIM AS\nOFFWILLER AS\n1\n2\nAS Mertzwiller\nWIHR AU VAL E.S.\nForfait\n3\n0\nBUHL FC\nINGERSHEIM F.C.\n2\n5\nGUEMAR AS\nMUESPACH ENT. AMO\nForfait\n0\n3\nMERTZEN A.S.\nBISCHHEIM SOLEIL FC\nForfait\n3\n0\nDAMBACH/VILLE US\nSCHWEIGHOUSE FC\n10\n0\nNIEDERBRONN US\nAS Strasbourg 2\n11\n0\nBARR FC"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U18 à 8 Alsace - POULE A - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u18-a-8-alsace-poule-a-phase-1-qqmp",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Alliance de la Basse-Zorn U18 Féminines",
+     "pts": "19",
+     "j": "7",
+     "g": "6",
+     "n": "1",
+     "p": "0",
+     "bp": "31",
+     "bc": "10",
+     "diff": "21",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "CS Neuhof Strasbourg U18 Féminines",
+     "pts": "12",
+     "j": "8",
+     "g": "4",
+     "n": "0",
+     "p": "4",
+     "bp": "24",
+     "bc": "21",
+     "diff": "3",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "AS Kilstett U18 Féminines",
+     "pts": "11",
+     "j": "7",
+     "g": "3",
+     "n": "2",
+     "p": "2",
+     "bp": "30",
+     "bc": "20",
+     "diff": "10",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "LA Wantzenau FC U18 Féminines",
+     "pts": "6",
+     "j": "6",
+     "g": "2",
+     "n": "0",
+     "p": "4",
+     "bp": "28",
+     "bc": "23",
+     "diff": "5",
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "AS Hohengoeft U18 Féminines",
+     "pts": "0",
+     "j": "6",
+     "g": "0",
+     "n": "1",
+     "p": "4",
+     "bp": "5",
+     "bc": "44",
+     "diff": "-39",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "N",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nKILSTETT AS\n4\n2\nSTRG NEUHOF CS\nHOHENGOEFT\nReporté\nLA WANTZENAU FC"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U18 à 8 Alsace - POULE B - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u18-a-8-alsace-poule-b-phase-1-qqnp",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Musau Strasbourg",
+     "pts": "21",
+     "j": "8",
+     "g": "7",
+     "n": "0",
+     "p": "1",
+     "bp": "89",
+     "bc": "8",
+     "diff": "81",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "S Reunis Zellwiller U18 Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "57",
+     "bc": "14",
+     "diff": "43",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FA Illkirch Graffenstaden U18 Féminines",
+     "pts": "11",
+     "j": "8",
+     "g": "4",
+     "n": "0",
+     "p": "3",
+     "bp": "25",
+     "bc": "47",
+     "diff": "-22",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "Groupement Féminin Strasbourg Sud U18 Féminines",
+     "pts": "9",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "5",
+     "bp": "16",
+     "bc": "39",
+     "diff": "-23",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "AS Munster U18 Féminines",
+     "pts": "0",
+     "j": "8",
+     "g": "0",
+     "n": "0",
+     "p": "8",
+     "bp": "4",
+     "bc": "83",
+     "diff": "-79",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nMUNSTER A.S.\n2\n5\nILLKIRCH GRAFF. FA\nAS Musau Strasbourg\n10\n0\nSTRASBOURG SUD GF"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U18 à 8 Alsace - POULE C - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u18-a-8-alsace-poule-c-phase-1-qqmm",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Groupement des Enfants de la Porte d'Alsace U18 Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "19",
+     "bc": "10",
+     "diff": "9",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Football Club Rosenau 1946 U18 Féminines",
+     "pts": "16",
+     "j": "6",
+     "g": "5",
+     "n": "1",
+     "p": "0",
+     "bp": "23",
+     "bc": "4",
+     "diff": "19",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Riedisheim U18 Féminines",
+     "pts": "8",
+     "j": "7",
+     "g": "2",
+     "n": "2",
+     "p": "3",
+     "bp": "12",
+     "bc": "17",
+     "diff": "-5",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Schlierbach U18 Féminines",
+     "pts": "3",
+     "j": "6",
+     "g": "1",
+     "n": "1",
+     "p": "3",
+     "bp": "5",
+     "bc": "12",
+     "diff": "-7",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "US Pfetterhouse U18 Féminines",
+     "pts": "3",
+     "j": "7",
+     "g": "1",
+     "n": "0",
+     "p": "6",
+     "bp": "10",
+     "bc": "26",
+     "diff": "-16",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\nReporté\nRIEDISHEIM F.C.\nSCHLIERBACH A.S.\nReporté\nENT.EPSUD"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 à 11 D1 Alsace - POULE UNIQUE - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-11-d1-alsace-poule-unique-phase-1-qqmn",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Strasbourg U15 Féminines",
+     "pts": "31",
+     "j": "13",
+     "g": "10",
+     "n": "1",
+     "p": "2",
+     "bp": "50",
+     "bc": "20",
+     "diff": "30",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC 1926 Pfastatt U15 Féminines",
+     "pts": "31",
+     "j": "12",
+     "g": "10",
+     "n": "1",
+     "p": "1",
+     "bp": "42",
+     "bc": "5",
+     "diff": "37",
+     "forme": [
+      "D",
+      "N",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "AS Illzach Modenheim U15 Féminines",
+     "pts": "26",
+     "j": "14",
+     "g": "8",
+     "n": "3",
+     "p": "2",
+     "bp": "34",
+     "bc": "26",
+     "diff": "8",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Erstein U15 Féminines",
+     "pts": "21",
+     "j": "13",
+     "g": "6",
+     "n": "3",
+     "p": "4",
+     "bp": "19",
+     "bc": "18",
+     "diff": "1",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Vendenheim 2 U15 Féminines",
+     "pts": "16",
+     "j": "13",
+     "g": "5",
+     "n": "1",
+     "p": "7",
+     "bp": "25",
+     "bc": "27",
+     "diff": "-2",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "Ernolsheim-Bruche Football Club U15 Féminines",
+     "pts": "11",
+     "j": "14",
+     "g": "3",
+     "n": "2",
+     "p": "9",
+     "bp": "18",
+     "bc": "44",
+     "diff": "-26",
+     "forme": [
+      "V",
+      "N",
+      "N",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "AS Coteaux Mulhouse U15 Féminines",
+     "pts": "10",
+     "j": "12",
+     "g": "3",
+     "n": "2",
+     "p": "6",
+     "bp": "12",
+     "bc": "23",
+     "diff": "-11",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 8,
+     "equipe": "Stadium Racing Colmar U15 Féminines",
+     "pts": "0",
+     "j": "13",
+     "g": "0",
+     "n": "1",
+     "p": "11",
+     "bp": "11",
+     "bc": "48",
+     "diff": "-37",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "11ÈME JOURNÉE\n\nVENDENHEIM FC\n0\n3\nPFASTATT FC\nERNO FC\n4\n6\nSTRASBOURG AS\nMULH. COTEAUX A.S.\n0\n1\nAS ILLZACH MODENHEIM\nERSTEIN AS\n5\n1\nCOLMAR SR FA"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 à 8 Alsace - POULE A - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-8-alsace-poule-a-phase-1-qqrb",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Ste Ouvriere Arts S Robertsau U15 Féminines",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "69",
+     "bc": "15",
+     "diff": "54",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "SR Hoenheim U15 Féminines",
+     "pts": "18",
+     "j": "8",
+     "g": "6",
+     "n": "0",
+     "p": "2",
+     "bp": "33",
+     "bc": "14",
+     "diff": "19",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Monswiller U15 Féminines",
+     "pts": "7",
+     "j": "8",
+     "g": "2",
+     "n": "1",
+     "p": "5",
+     "bp": "24",
+     "bc": "38",
+     "diff": "-14",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Hohengoeft U15 Féminines",
+     "pts": "6",
+     "j": "8",
+     "g": "2",
+     "n": "1",
+     "p": "4",
+     "bp": "16",
+     "bc": "48",
+     "diff": "-32",
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Drusenheim U15 Féminines",
+     "pts": "2",
+     "j": "8",
+     "g": "1",
+     "n": "0",
+     "p": "6",
+     "bp": "12",
+     "bc": "39",
+     "diff": "-27",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nHOENHEIM SR\n2\n3\nSOAS ENT. ASL ROB\nDRUSENHEIM FC\nForfait\n3\n0\nHOHENGOEFT"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 à 8 Alsace - POULE B - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-8-alsace-poule-b-phase-1-qqr9",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Groupement Bruche Ackerland U15 Féminines",
+     "pts": "19",
+     "j": "8",
+     "g": "6",
+     "n": "1",
+     "p": "1",
+     "bp": "30",
+     "bc": "12",
+     "diff": "18",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "S Reunis Zellwiller U15 Féminines",
+     "pts": "14",
+     "j": "8",
+     "g": "4",
+     "n": "2",
+     "p": "2",
+     "bp": "25",
+     "bc": "18",
+     "diff": "7",
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Haslach U15 Féminines",
+     "pts": "12",
+     "j": "8",
+     "g": "3",
+     "n": "3",
+     "p": "2",
+     "bp": "22",
+     "bc": "16",
+     "diff": "6",
+     "forme": [
+      "N",
+      "D",
+      "V",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "Groupement Féminin Strasbourg Sud U15 Féminines",
+     "pts": "6",
+     "j": "8",
+     "g": "1",
+     "n": "3",
+     "p": "4",
+     "bp": "22",
+     "bc": "38",
+     "diff": "-16",
+     "forme": [
+      "V",
+      "N",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Lingolsheim",
+     "pts": "3",
+     "j": "8",
+     "g": "0",
+     "n": "3",
+     "p": "5",
+     "bp": "10",
+     "bc": "25",
+     "diff": "-15",
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FCO Strasbourg Koenigshoffen 1906 U15 Féminines",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
+     "forme": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nBRUCHE ACKERLAND\n7\n1\nFC Lingolsheim\nZELLWILLER SR\nForfait\n0\n0\nSTRG FCOSK06\nHASLACH ENT. HUG\n2\n2\nSTRASBOURG SUD GF"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 à 8 Alsace - POULE C - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-8-alsace-poule-c-phase-1-qqrg",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Racing Club Corcieux U15 Féminines",
+     "pts": "26",
+     "j": "10",
+     "g": "8",
+     "n": "2",
+     "p": "0",
+     "bp": "63",
+     "bc": "7",
+     "diff": "56",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "SC Sélestat U15 Féminines",
+     "pts": "20",
+     "j": "10",
+     "g": "6",
+     "n": "2",
+     "p": "2",
+     "bp": "30",
+     "bc": "18",
+     "diff": "12",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Bennwihr U15 Féminines",
+     "pts": "17",
+     "j": "10",
+     "g": "5",
+     "n": "2",
+     "p": "3",
+     "bp": "26",
+     "bc": "17",
+     "diff": "9",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Rouffach U15 Féminines",
+     "pts": "13",
+     "j": "10",
+     "g": "4",
+     "n": "1",
+     "p": "5",
+     "bp": "17",
+     "bc": "24",
+     "diff": "-7",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Wettolsheim U15 Féminines",
+     "pts": "4",
+     "j": "9",
+     "g": "1",
+     "n": "1",
+     "p": "7",
+     "bp": "7",
+     "bc": "55",
+     "diff": "-48",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FC Buhl U15 Féminines",
+     "pts": "2",
+     "j": "9",
+     "g": "1",
+     "n": "0",
+     "p": "7",
+     "bp": "1",
+     "bc": "23",
+     "diff": "-22",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nR.C. CORCIEUX\n7\n0\nBENNWIHR F.C\nSELESTAT SC\n8\n0\nROUFFACH FC\nBUHL FC\nReporté\nWETTOLSHEIM F.C."
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 à 8 Alsace - POULE D - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-8-alsace-poule-d-phase-1-qqri",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Thann FC 2017 U15 Féminines",
+     "pts": "22",
+     "j": "10",
+     "g": "6",
+     "n": "4",
+     "p": "0",
+     "bp": "18",
+     "bc": "8",
+     "diff": "10",
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "US Azzurri Mulhouse",
+     "pts": "21",
+     "j": "10",
+     "g": "6",
+     "n": "3",
+     "p": "1",
+     "bp": "24",
+     "bc": "12",
+     "diff": "12",
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "Groupement des Enfants de la Porte d'Alsace U15 Féminines",
+     "pts": "15",
+     "j": "10",
+     "g": "5",
+     "n": "0",
+     "p": "5",
+     "bp": "13",
+     "bc": "17",
+     "diff": "-4",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "US Pfetterhouse",
+     "pts": "13",
+     "j": "10",
+     "g": "4",
+     "n": "1",
+     "p": "5",
+     "bp": "15",
+     "bc": "15",
+     "diff": "0",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC 1926 Pfastatt 2",
+     "pts": "9",
+     "j": "10",
+     "g": "2",
+     "n": "3",
+     "p": "5",
+     "bp": "13",
+     "bc": "15",
+     "diff": "-2",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "N",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FC Habsheim 2 U15 Féminines",
+     "pts": "2",
+     "j": "10",
+     "g": "0",
+     "n": "3",
+     "p": "6",
+     "bp": "3",
+     "bc": "19",
+     "diff": "-16",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "N",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nHABSHEIM FC\n0\n0\nTHANN FC\nFC 1926 Pfastatt 2\n1\n3\nUS Pfetterhouse\nUS Azzurri Mulhouse\n5\n1\nGR.E.P.A"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 A 11 D2 Alsace - POULE A - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-11-d2-alsace-poule-a-phase-1-qqn1",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Union Sportive de Trois-Maisons Phalsbourg",
+     "pts": "26",
+     "j": "10",
+     "g": "8",
+     "n": "2",
+     "p": "0",
+     "bp": "36",
+     "bc": "12",
+     "diff": "24",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC Sarrebourg U15 Féminines",
+     "pts": "22",
+     "j": "10",
+     "g": "6",
+     "n": "4",
+     "p": "0",
+     "bp": "40",
+     "bc": "12",
+     "diff": "28",
+     "forme": [
+      "V",
+      "N",
+      "N",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FR Haguenau U15 Féminines",
+     "pts": "16",
+     "j": "10",
+     "g": "5",
+     "n": "1",
+     "p": "4",
+     "bp": "19",
+     "bc": "13",
+     "diff": "6",
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Ohlungen U15 Féminines",
+     "pts": "16",
+     "j": "10",
+     "g": "5",
+     "n": "1",
+     "p": "4",
+     "bp": "14",
+     "bc": "10",
+     "diff": "4",
+     "forme": [
+      "V",
+      "V",
+      "N",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "Société Sportive Brumath U15 Féminines",
+     "pts": "2",
+     "j": "10",
+     "g": "1",
+     "n": "1",
+     "p": "6",
+     "bp": "10",
+     "bc": "32",
+     "diff": "-22",
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "Kometrib Section Jeunesse U15 Féminines",
+     "pts": "1",
+     "j": "10",
+     "g": "0",
+     "n": "1",
+     "p": "9",
+     "bp": "6",
+     "bc": "46",
+     "diff": "-40",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "N"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nSARREBOURG FC\n12\n0\nKOMETRIB SJ\nOHLUNGEN AS\n1\n0\nBRUMATH SS\nHAGUENAU FCSR\n1\n3\nUnion Sportive de Trois-Maisons"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 A 11 D2 Alsace - POULE B - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-11-d2-alsace-poule-b-phase-1-qqn5",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "U.S.L. Duppigheim U15 Féminines",
+     "pts": "21",
+     "j": "10",
+     "g": "7",
+     "n": "0",
+     "p": "3",
+     "bp": "32",
+     "bc": "19",
+     "diff": "13",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "AS Holtzheim U15 Féminines",
+     "pts": "15",
+     "j": "10",
+     "g": "5",
+     "n": "1",
+     "p": "3",
+     "bp": "27",
+     "bc": "19",
+     "diff": "8",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "AS Muttersholtz U15 Féminines",
+     "pts": "9",
+     "j": "9",
+     "g": "3",
+     "n": "0",
+     "p": "6",
+     "bp": "15",
+     "bc": "46",
+     "diff": "-31",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "A.Pop. Joie et Sante Strasbourg U15 Féminines",
+     "pts": "5",
+     "j": "10",
+     "g": "1",
+     "n": "2",
+     "p": "7",
+     "bp": "13",
+     "bc": "21",
+     "diff": "-8",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "SC Schiltigheim U15 Féminines",
+     "pts": "2",
+     "j": "9",
+     "g": "1",
+     "n": "1",
+     "p": "5",
+     "bp": "13",
+     "bc": "39",
+     "diff": "-26",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "14ÈME JOURNÉE\n\nDUPPIGHEIM USL\n14\n0\nMUTTERSHOLTZ AS\nSCHILTIGHEIM SC\n1\n1\nSTRASBOURG JSK"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U15 A 11 D2 Alsace - POULE C - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u15-a-11-d2-alsace-poule-c-phase-1-qqn2",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Habsheim U15 Féminines",
+     "pts": "21",
+     "j": "8",
+     "g": "7",
+     "n": "0",
+     "p": "1",
+     "bp": "30",
+     "bc": "4",
+     "diff": "26",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Ste S Zillisheim U15 Féminines",
+     "pts": "15",
+     "j": "7",
+     "g": "5",
+     "n": "0",
+     "p": "2",
+     "bp": "21",
+     "bc": "12",
+     "diff": "9",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "AS Blodelsheim",
+     "pts": "9",
+     "j": "7",
+     "g": "3",
+     "n": "0",
+     "p": "4",
+     "bp": "11",
+     "bc": "8",
+     "diff": "3",
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Saint-Louis Neuweg U15 Féminines",
+     "pts": "7",
+     "j": "8",
+     "g": "2",
+     "n": "1",
+     "p": "5",
+     "bp": "12",
+     "bc": "23",
+     "diff": "-11",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "Alsasud U15 Féminines",
+     "pts": "1",
+     "j": "6",
+     "g": "0",
+     "n": "1",
+     "p": "5",
+     "bp": "6",
+     "bc": "33",
+     "diff": "-27",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nHABSHEIM FC\n1\n0\nAS Blodelsheim\nALSASUD\nReporté\nZILLISHEIM SS"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D1 Alsace - POULE UNIQUE - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d1-alsace-poule-unique-phase-1-qqmo",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Vendenheim U13 Féminines",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "88",
+     "bc": "4",
+     "diff": "84",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Stadium Racing Colmar U13 Féminines",
+     "pts": "21",
+     "j": "8",
+     "g": "7",
+     "n": "0",
+     "p": "1",
+     "bp": "47",
+     "bc": "11",
+     "diff": "36",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "RC Strasbourg Alsace U13 Féminines",
+     "pts": "16",
+     "j": "8",
+     "g": "5",
+     "n": "1",
+     "p": "2",
+     "bp": "74",
+     "bc": "21",
+     "diff": "53",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "Agiir Florival U13 Féminines",
+     "pts": "14",
+     "j": "8",
+     "g": "4",
+     "n": "2",
+     "p": "2",
+     "bp": "27",
+     "bc": "13",
+     "diff": "14",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "AS Illzach Modenheim U13 Féminines",
+     "pts": "9",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "5",
+     "bp": "24",
+     "bc": "35",
+     "diff": "-11",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FC Habsheim U13 Féminines",
+     "pts": "9",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "5",
+     "bp": "17",
+     "bc": "28",
+     "diff": "-11",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "D",
+      "V"
+     ]
+    },
+    {
+     "rang": 7,
+     "equipe": "FC 1926 Pfastatt U13 Féminines",
+     "pts": "9",
+     "j": "8",
+     "g": "3",
+     "n": "0",
+     "p": "5",
+     "bp": "16",
+     "bc": "63",
+     "diff": "-47",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 8,
+     "equipe": "Ernolsheim-Bruche Football Club U13 Féminines",
+     "pts": "4",
+     "j": "8",
+     "g": "1",
+     "n": "1",
+     "p": "6",
+     "bp": "14",
+     "bc": "51",
+     "diff": "-37",
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 9,
+     "equipe": "AS Coteaux Mulhouse U13 Féminines",
+     "pts": "0",
+     "j": "8",
+     "g": "0",
+     "n": "0",
+     "p": "8",
+     "bp": "11",
+     "bc": "92",
+     "diff": "-81",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 10,
+     "equipe": "ES Molsheim Ernolsheim U13 Féminines",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
+     "forme": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+     ]
+    }
+   ],
+   "matchs_texte": "9ÈME JOURNÉE\n\nCOLMAR SR FA\n2\n1\nAGIIR FLORIVAL\nERNO FC\n8\n3\nMULH. COTEAUX A.S.\nMOLSHEIM ERNO. ES\nForfait\n0\n0\nVENDENHEIM FC\nHABSHEIM FC\n1\n2\nPFASTATT FC\nAS ILLZACH MODENHEIM\n1\n8\nSTRASBOURG ALSACE RC"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE A - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-a-phase-1-qqpr",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Vendenheim 2 U13 Féminines",
+     "pts": "26",
+     "j": "10",
+     "g": "8",
+     "n": "2",
+     "p": "0",
+     "bp": "52",
+     "bc": "6",
+     "diff": "46",
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Union Sportive de Trois-Maisons Phalsbourg U13 Féminines",
+     "pts": "20",
+     "j": "10",
+     "g": "6",
+     "n": "2",
+     "p": "2",
+     "bp": "36",
+     "bc": "7",
+     "diff": "29",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "N"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "US Oberlauterbach Ederbach U13 Féminines",
+     "pts": "18",
+     "j": "10",
+     "g": "6",
+     "n": "0",
+     "p": "4",
+     "bp": "19",
+     "bc": "14",
+     "diff": "5",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Kilstett U13 Féminines",
+     "pts": "11",
+     "j": "10",
+     "g": "3",
+     "n": "2",
+     "p": "5",
+     "bp": "14",
+     "bc": "26",
+     "diff": "-12",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "Alliance de la Basse-Zorn U13 Féminines",
+     "pts": "11",
+     "j": "10",
+     "g": "3",
+     "n": "2",
+     "p": "5",
+     "bp": "19",
+     "bc": "57",
+     "diff": "-38",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FR Haguenau U13 Féminines",
+     "pts": "-10",
+     "j": "10",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "30",
+     "diff": "-30",
+     "forme": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nVENDENHEIM FC\nForfait\n3\n0\nHAGUENAU FCSR\nALLIANCE BASSE ZORN\n1\n16\nENT.ESPOIR 24\nUS Oberlauterbach Ederbach U13 F\n4\n1\nKILSTETT AS"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE B - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-b-phase-1-qqpp",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Union Sportive de Trois-Maisons Phalsbourg 2 U13 Féminines",
+     "pts": "21",
+     "j": "7",
+     "g": "7",
+     "n": "0",
+     "p": "0",
+     "bp": "73",
+     "bc": "2",
+     "diff": "71",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Kometrib Section Jeunesse U13 Féminines",
+     "pts": "15",
+     "j": "8",
+     "g": "5",
+     "n": "0",
+     "p": "3",
+     "bp": "47",
+     "bc": "26",
+     "diff": "21",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Sarrebourg U13 Féminines",
+     "pts": "15",
+     "j": "8",
+     "g": "5",
+     "n": "0",
+     "p": "3",
+     "bp": "41",
+     "bc": "25",
+     "diff": "16",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FC Monswiller U13 Féminines",
+     "pts": "1",
+     "j": "6",
+     "g": "0",
+     "n": "1",
+     "p": "5",
+     "bp": "4",
+     "bc": "55",
+     "diff": "-51",
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "Zornthal FC U13 Féminines",
+     "pts": "1",
+     "j": "7",
+     "g": "0",
+     "n": "1",
+     "p": "6",
+     "bp": "12",
+     "bc": "69",
+     "diff": "-57",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "N",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nMONSWILLER FC\nReporté\nENT.ESPOIR 24\nKOMETRIB SJ\n12\n2\nZORNTHAL FC"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE C - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-c-phase-1-qqpk",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Musau Strasbourg U13 Féminines",
+     "pts": "28",
+     "j": "10",
+     "g": "9",
+     "n": "1",
+     "p": "0",
+     "bp": "67",
+     "bc": "6",
+     "diff": "61",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "AS Strasbourg U13 Féminines",
+     "pts": "22",
+     "j": "10",
+     "g": "7",
+     "n": "1",
+     "p": "2",
+     "bp": "52",
+     "bc": "16",
+     "diff": "36",
+     "forme": [
+      "D",
+      "V",
+      "V",
+      "N",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "Ste Ouvriere Arts S Robertsau U13 Féminines",
+     "pts": "21",
+     "j": "10",
+     "g": "7",
+     "n": "0",
+     "p": "3",
+     "bp": "53",
+     "bc": "29",
+     "diff": "24",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Neudorf 1925 U13 Féminines",
+     "pts": "12",
+     "j": "10",
+     "g": "4",
+     "n": "0",
+     "p": "6",
+     "bp": "15",
+     "bc": "32",
+     "diff": "-17",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "SC Schiltigheim U13 Féminines",
+     "pts": "3",
+     "j": "10",
+     "g": "1",
+     "n": "1",
+     "p": "7",
+     "bp": "10",
+     "bc": "53",
+     "diff": "-43",
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "SR Hoenheim U13 Féminines",
+     "pts": "1",
+     "j": "10",
+     "g": "0",
+     "n": "1",
+     "p": "9",
+     "bp": "13",
+     "bc": "74",
+     "diff": "-61",
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nSTRG NEUDORF AS\n1\n0\nSCHILTIGHEIM SC\nHOENHEIM SR\n0\n12\nSTRASBOURG AS\nMUSAU STRASBOURG\n4\n0\nSOAS ENT. ASL ROB"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE D - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-d-phase-1-qqpm",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Groupement Bruche Ackerland U13 Féminines",
+     "pts": "18",
+     "j": "6",
+     "g": "6",
+     "n": "0",
+     "p": "0",
+     "bp": "49",
+     "bc": "4",
+     "diff": "45",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "FC Breuschwickersheim U13 Féminines",
+     "pts": "9",
+     "j": "6",
+     "g": "3",
+     "n": "0",
+     "p": "3",
+     "bp": "10",
+     "bc": "17",
+     "diff": "-7",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "A.Pop. Joie et Sante Strasbourg",
+     "pts": "7",
+     "j": "6",
+     "g": "2",
+     "n": "1",
+     "p": "3",
+     "bp": "15",
+     "bc": "20",
+     "diff": "-5",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "U.S.L. Duppigheim U13 Féminines",
+     "pts": "0",
+     "j": "6",
+     "g": "0",
+     "n": "1",
+     "p": "4",
+     "bp": "5",
+     "bc": "38",
+     "diff": "-33",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "SC Red Star Strasbourg U13 Féminines",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
+     "forme": [
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "FCO Strasbourg Koenigshoffen 1906 U13 Féminines",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
+     "forme": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nA.Pop. Joie et Sante Strasbourg\n3\n3\nDUPPIGHEIM USL\nSTRG RED STAR\nForfait\n0\n0\nBRUCHE ACKERLAND\nSTRG FCOSK06\nForfait\n0\n0\nBREUSCHWICKERSHEIM"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE E - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-e-phase-1-qqpq",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "AS Erstein U13 Féminines",
+     "pts": "30",
+     "j": "10",
+     "g": "10",
+     "n": "0",
+     "p": "0",
+     "bp": "99",
+     "bc": "3",
+     "diff": "96",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "S Reunis Zellwiller U13 Féminines",
+     "pts": "21",
+     "j": "10",
+     "g": "7",
+     "n": "0",
+     "p": "3",
+     "bp": "46",
+     "bc": "34",
+     "diff": "12",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "US Hindisheim U13 Féminines",
+     "pts": "16",
+     "j": "10",
+     "g": "5",
+     "n": "1",
+     "p": "4",
+     "bp": "33",
+     "bc": "34",
+     "diff": "-1",
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "FA Illkirch Graffenstaden U13 Féminines",
+     "pts": "10",
+     "j": "10",
+     "g": "3",
+     "n": "1",
+     "p": "6",
+     "bp": "12",
+     "bc": "33",
+     "diff": "-21",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Lingolsheim U13 Féminines",
+     "pts": "9",
+     "j": "10",
+     "g": "3",
+     "n": "1",
+     "p": "5",
+     "bp": "23",
+     "bc": "54",
+     "diff": "-31",
+     "forme": [
+      "N",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "Groupement Féminin Strasbourg Sud U13 Féminines",
+     "pts": "1",
+     "j": "10",
+     "g": "0",
+     "n": "1",
+     "p": "9",
+     "bp": "16",
+     "bc": "71",
+     "diff": "-55",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nSTRASBOURG SUD GF\n1\n10\nZELLWILLER SR\nILLKIRCH GRAFF. FA\n0\n8\nERSTEIN AS\nLINGOLSHEIM FC\n3\n3\nHINDI ENT. KRAUT"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE F - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-f-phase-1-qqpn",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Artolsheim U13 Féminines",
+     "pts": "27",
+     "j": "10",
+     "g": "9",
+     "n": "0",
+     "p": "1",
+     "bp": "72",
+     "bc": "15",
+     "diff": "57",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Stadium Racing Colmar 2 U13 Féminines",
+     "pts": "25",
+     "j": "10",
+     "g": "8",
+     "n": "1",
+     "p": "1",
+     "bp": "56",
+     "bc": "14",
+     "diff": "42",
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Bennwihr U13 Féminines",
+     "pts": "15",
+     "j": "10",
+     "g": "4",
+     "n": "3",
+     "p": "3",
+     "bp": "39",
+     "bc": "35",
+     "diff": "4",
+     "forme": [
+      "D",
+      "N",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "AS Canton Vert U13 Féminines",
+     "pts": "11",
+     "j": "10",
+     "g": "3",
+     "n": "2",
+     "p": "5",
+     "bp": "23",
+     "bc": "39",
+     "diff": "-16",
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "D",
+      "N"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "FC Wettolsheim U13 Féminines",
+     "pts": "4",
+     "j": "10",
+     "g": "1",
+     "n": "1",
+     "p": "8",
+     "bp": "13",
+     "bc": "55",
+     "diff": "-42",
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "SC Sélestat U13 Féminines",
+     "pts": "3",
+     "j": "10",
+     "g": "1",
+     "n": "1",
+     "p": "7",
+     "bp": "10",
+     "bc": "55",
+     "diff": "-45",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "N"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nCOLMAR SR FA\n3\n0\nWETTOLSHEIM F.C.\nFC ARTOLSHEIM - ASM\n12\n1\nBENNWIHR F.C\nCANTON VERT A.S.\nForfait\n3\n0\nSELESTAT SC"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE G - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-g-phase-1-qqps",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "FC Rouffach U13 Féminines",
+     "pts": "24",
+     "j": "8",
+     "g": "8",
+     "n": "0",
+     "p": "0",
+     "bp": "111",
+     "bc": "6",
+     "diff": "105",
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "AS Blodelsheim U13 Féminines",
+     "pts": "12",
+     "j": "7",
+     "g": "4",
+     "n": "0",
+     "p": "3",
+     "bp": "31",
+     "bc": "34",
+     "diff": "-3",
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "Agiir Florival 2 U13 Féminines",
+     "pts": "11",
+     "j": "8",
+     "g": "4",
+     "n": "0",
+     "p": "4",
+     "bp": "47",
+     "bc": "29",
+     "diff": "18",
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "US Azzurri Mulhouse",
+     "pts": "6",
+     "j": "8",
+     "g": "2",
+     "n": "0",
+     "p": "6",
+     "bp": "29",
+     "bc": "58",
+     "diff": "-29",
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "CS Mulhouse Bourtzwiller F U13 Féminines",
+     "pts": "-1",
+     "j": "7",
+     "g": "0",
+     "n": "0",
+     "p": "6",
+     "bp": "4",
+     "bc": "97",
+     "diff": "-93",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 6,
+     "equipe": "RC Mulhouse",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
+     "forme": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nMULH. BOURTZWILLER\nForfait\n0\n0\nRC Mulhouse\nROUFFACH FC\n12\n2\nAGIIR FLORIVAL\nUS Azzurri Mulhouse\n2\n4\nBLODELSHEIM BANTZ US"
+  },
+  {
+   "zone": "Départemental",
+   "nom": "Fém U13 D2 Alsace - POULE H - Phase 1",
+   "url": "https://scorenco.com/football/competitions/fem-u13-d2-alsace-poule-h-phase-1-qqpu",
+   "classement": [
+    {
+     "rang": 1,
+     "equipe": "Football Club Rosenau 1946 U13 Féminines",
+     "pts": "13",
+     "j": "5",
+     "g": "4",
+     "n": "1",
+     "p": "0",
+     "bp": "15",
+     "bc": "3",
+     "diff": "12",
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 2,
+     "equipe": "Alsasud U13 Féminines",
+     "pts": "11",
+     "j": "6",
+     "g": "3",
+     "n": "2",
+     "p": "1",
+     "bp": "33",
+     "bc": "5",
+     "diff": "28",
+     "forme": [
+      "N",
+      "V",
+      "N",
+      "V",
+      "V"
+     ]
+    },
+    {
+     "rang": 3,
+     "equipe": "FC Habsheim 2 U13 Féminines",
+     "pts": "7",
+     "j": "6",
+     "g": "2",
+     "n": "1",
+     "p": "3",
+     "bp": "18",
+     "bc": "15",
+     "diff": "3",
+     "forme": [
+      "N",
+      "D",
+      "V",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 4,
+     "equipe": "Groupement des Enfants de la Porte d'Alsace U13 Féminines",
+     "pts": "0",
+     "j": "5",
+     "g": "0",
+     "n": "0",
+     "p": "5",
+     "bp": "1",
+     "bc": "44",
+     "diff": "-43",
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    {
+     "rang": 5,
+     "equipe": "US Pfetterhouse U13 Féminines",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0",
+     "forme": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+     ]
+    }
+   ],
+   "matchs_texte": "10ÈME JOURNÉE\n\nENT.EPSUD\nForfait\n0\n0\nALSASUD\nFC ROSENAU 1946\nReporté\nGR.E.P.A"
+  }
+ ]
 }
