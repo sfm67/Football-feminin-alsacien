@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-23T11:59:47.556509Z",
+ "mis_a_jour": "2026-12-24T12:08:32.542612Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -787,7 +787,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nHOHENGOEFT\n2\n3\nWOLXHEIM CS\nLIXHAUSEN FC\nReporté\nPFULGRIESHEIM AS"
+   "matchs_texte": "10ÈME JOURNÉE\n\nHOHENGOEFT\n2\n3\nWOLXHEIM CS\nLIXHAUSEN FC\n20 déc.\nPFULGRIESHEIM AS"
   },
   {
    "zone": "Départemental",
@@ -854,10 +854,10 @@
     {
      "rang": 4,
      "equipe": "AS Bischoffsheim Féminines",
-     "pts": "3",
-     "j": "7",
+     "pts": "4",
+     "j": "8",
      "g": "1",
-     "n": "0",
+     "n": "1",
      "p": "6",
      "bp": "5",
      "bc": "21",
@@ -873,10 +873,10 @@
     {
      "rang": 5,
      "equipe": "Association Sportive Ottrott Féminines",
-     "pts": "2",
-     "j": "7",
+     "pts": "3",
+     "j": "8",
      "g": "0",
-     "n": "2",
+     "n": "3",
      "p": "5",
      "bp": "13",
      "bc": "23",
@@ -1096,7 +1096,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nBUHL FC\nReporté\nHERRL.ENT. ELSBOURG\nGUNSBACH U.S.\n0\n0\nINGERSHEIM F.C."
+   "matchs_texte": "10ÈME JOURNÉE\n\nGUNSBACH U.S.\n0\n0\nINGERSHEIM F.C.\nBUHL FC\n20 déc.\nHERRL.ENT. ELSBOURG"
   },
   {
    "zone": "Départemental",
@@ -1416,7 +1416,7 @@
      "bc": "1",
      "diff": "99",
      "forme": [
-      "V",
+      "N",
       "V",
       "V",
       "V",
@@ -1473,7 +1473,7 @@
      "bc": "8",
      "diff": "10",
      "forme": [
-      "D",
+      "N",
       "V",
       "N",
       "V",
@@ -1662,16 +1662,16 @@
     {
      "rang": 2,
      "equipe": "FC Bennwihr Féminines",
-     "pts": "22",
-     "j": "8",
+     "pts": "23",
+     "j": "9",
      "g": "7",
-     "n": "1",
+     "n": "2",
      "p": "0",
      "bp": "33",
      "bc": "5",
      "diff": "28",
      "forme": [
-      "V",
+      "N",
       "V",
       "V",
       "V",
@@ -1681,17 +1681,17 @@
     {
      "rang": 3,
      "equipe": "AS Heimsbrunn Féminines",
-     "pts": "19",
-     "j": "8",
+     "pts": "20",
+     "j": "9",
      "g": "6",
-     "n": "1",
+     "n": "2",
      "p": "1",
      "bp": "26",
      "bc": "8",
      "diff": "18",
      "forme": [
+      "N",
       "V",
-      "D",
       "V",
       "V",
       "D"
@@ -1757,10 +1757,10 @@
     {
      "rang": 7,
      "equipe": "US Pfetterhouse Féminines",
-     "pts": "9",
-     "j": "8",
+     "pts": "10",
+     "j": "9",
      "g": "3",
-     "n": "0",
+     "n": "1",
      "p": "5",
      "bp": "18",
      "bc": "23",
@@ -1814,10 +1814,10 @@
     {
      "rang": 10,
      "equipe": "US Vallee de la Thur Féminines",
-     "pts": "-1",
-     "j": "8",
+     "pts": "0",
+     "j": "9",
      "g": "0",
-     "n": "0",
+     "n": "1",
      "p": "7",
      "bp": "2",
      "bc": "45",
@@ -1831,7 +1831,7 @@
      ]
     }
    ],
-   "matchs_texte": "1ÈRE JOURNÉE\n\nENT.FCPRZ\n0\n4\nFC Saint-Louis Neuweg\nMUESPACH ENT. AMO\n2\n5\nHIRTZ GF CENTRE HTRH\nPFETTERHOUSE U.S.\nReporté\nVALLEE THUR U.S.\nHABSHEIM FC\nForfait\n3\n0\nWIDENSOLEN S.R.\nBENNWIHR F.C\n5\n0\nHEIMSBRUNN A.S."
+   "matchs_texte": "1ÈRE JOURNÉE\n\nENT.FCPRZ\n0\n4\nFC Saint-Louis Neuweg\nMUESPACH ENT. AMO\n2\n5\nHIRTZ GF CENTRE HTRH\nHABSHEIM FC\nForfait\n3\n0\nWIDENSOLEN S.R.\nBENNWIHR F.C\n0\n0\nHEIMSBRUNN A.S.\nPFETTERHOUSE U.S.\n20 déc.\nVALLEE THUR U.S."
   },
   {
    "zone": "Départemental",
@@ -1948,7 +1948,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nKILSTETT AS\n4\n2\nSTRG NEUHOF CS\nHOHENGOEFT\nReporté\nLA WANTZENAU FC"
+   "matchs_texte": "10ÈME JOURNÉE\n\nHOHENGOEFT\n22 août\n14:30\nLA WANTZENAU FC\nKILSTETT AS\n4\n2\nSTRG NEUHOF CS"
   },
   {
    "zone": "Départemental",
@@ -2154,7 +2154,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\nReporté\nRIEDISHEIM F.C.\nSCHLIERBACH A.S.\nReporté\nENT.EPSUD"
+   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\n22 août\n12:30\nRIEDISHEIM F.C.\nSCHLIERBACH A.S.\n22 août\n12:30\nENT.EPSUD"
   },
   {
    "zone": "Départemental",
@@ -2661,7 +2661,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nR.C. CORCIEUX\n7\n0\nBENNWIHR F.C\nSELESTAT SC\n8\n0\nROUFFACH FC\nBUHL FC\nReporté\nWETTOLSHEIM F.C."
+   "matchs_texte": "10ÈME JOURNÉE\n\nBUHL FC\n29 août\n12:30\nWETTOLSHEIM F.C.\nR.C. CORCIEUX\n7\n0\nBENNWIHR F.C\nSELESTAT SC\n8\n0\nROUFFACH FC"
   },
   {
    "zone": "Départemental",
@@ -3111,7 +3111,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nALSASUD\n22 août\n08:00\nZILLISHEIM SS\nHABSHEIM FC\n1\n0\nAS Blodelsheim"
+   "matchs_texte": "10ÈME JOURNÉE\n\nALSASUD\n0\n0\nZILLISHEIM SS\nHABSHEIM FC\n1\n0\nAS Blodelsheim"
   },
   {
    "zone": "Départemental",
@@ -3534,7 +3534,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nMONSWILLER FC\nReporté\nENT.ESPOIR 24\nKOMETRIB SJ\n12\n2\nZORNTHAL FC"
+   "matchs_texte": "10ÈME JOURNÉE\n\nMONSWILLER FC\n22 août\n12:00\nENT.ESPOIR 24\nKOMETRIB SJ\n12\n2\nZORNTHAL FC"
   },
   {
    "zone": "Départemental",
@@ -4244,7 +4244,7 @@
      ]
     }
    ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\n29 août\n12:30\nGR.E.P.A\nENT.EPSUD\nForfait\n0\n0\nALSASUD"
+   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\n0\n0\nGR.E.P.A\nENT.EPSUD\nForfait\n0\n0\nALSASUD"
   }
  ]
 }
