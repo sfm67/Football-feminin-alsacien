@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T12:08:32.542612Z",
+ "mis_a_jour": "2026-12-25T11:56:52.901909Z",
  "competitions": [
   {
    "zone": "Départemental",
@@ -2052,109 +2052,6 @@
     }
    ],
    "matchs_texte": "10ÈME JOURNÉE\n\nMUNSTER A.S.\n2\n5\nILLKIRCH GRAFF. FA\nAS Musau Strasbourg\n10\n0\nSTRASBOURG SUD GF"
-  },
-  {
-   "zone": "Départemental",
-   "nom": "Fém U18 à 8 Alsace - POULE C - Phase 1",
-   "url": "https://scorenco.com/football/competitions/fem-u18-a-8-alsace-poule-c-phase-1-qqmm",
-   "classement": [
-    {
-     "rang": 1,
-     "equipe": "Football Club Rosenau 1946 U18 Féminines",
-     "pts": "18",
-     "j": "8",
-     "g": "5",
-     "n": "3",
-     "p": "0",
-     "bp": "23",
-     "bc": "4",
-     "diff": "19",
-     "forme": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ]
-    },
-    {
-     "rang": 2,
-     "equipe": "Groupement des Enfants de la Porte d'Alsace U18 Féminines",
-     "pts": "18",
-     "j": "8",
-     "g": "6",
-     "n": "0",
-     "p": "2",
-     "bp": "19",
-     "bc": "10",
-     "diff": "9",
-     "forme": [
-      "V",
-      "V",
-      "D",
-      "V",
-      "V"
-     ]
-    },
-    {
-     "rang": 3,
-     "equipe": "FC Riedisheim U18 Féminines",
-     "pts": "9",
-     "j": "8",
-     "g": "2",
-     "n": "3",
-     "p": "3",
-     "bp": "12",
-     "bc": "17",
-     "diff": "-5",
-     "forme": [
-      "V",
-      "D",
-      "V",
-      "N",
-      "D"
-     ]
-    },
-    {
-     "rang": 4,
-     "equipe": "AS Schlierbach U18 Féminines",
-     "pts": "5",
-     "j": "8",
-     "g": "1",
-     "n": "3",
-     "p": "3",
-     "bp": "5",
-     "bc": "12",
-     "diff": "-7",
-     "forme": [
-      "D",
-      "N",
-      "D",
-      "D",
-      "V"
-     ]
-    },
-    {
-     "rang": 5,
-     "equipe": "US Pfetterhouse U18 Féminines",
-     "pts": "4",
-     "j": "8",
-     "g": "1",
-     "n": "1",
-     "p": "6",
-     "bp": "10",
-     "bc": "26",
-     "diff": "-16",
-     "forme": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "V"
-     ]
-    }
-   ],
-   "matchs_texte": "10ÈME JOURNÉE\n\nFC ROSENAU 1946\n22 août\n12:30\nRIEDISHEIM F.C.\nSCHLIERBACH A.S.\n22 août\n12:30\nENT.EPSUD"
   },
   {
    "zone": "Départemental",
